@@ -1,0 +1,8383 @@
+{
+  "ast_file_status": [
+    {
+      "commits": 72,
+      "files": 94,
+      "is_test": 0,
+      "repository": "Flask",
+      "status": "ok"
+    },
+    {
+      "commits": 30,
+      "files": 37,
+      "is_test": 1,
+      "repository": "Flask",
+      "status": "ok"
+    },
+    {
+      "commits": 38,
+      "files": 59,
+      "is_test": 0,
+      "repository": "requests",
+      "status": "ok"
+    },
+    {
+      "commits": 25,
+      "files": 28,
+      "is_test": 1,
+      "repository": "requests",
+      "status": "ok"
+    }
+  ],
+  "ast_node_summary": [
+    {
+      "absolute_change": 1165,
+      "affected_files": 83,
+      "after_count": 97652,
+      "before_count": 96921,
+      "decrease": 217,
+      "increase": 948,
+      "net_change": 731,
+      "node_type": "Name",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 375,
+      "affected_files": 67,
+      "after_count": 20801,
+      "before_count": 20612,
+      "decrease": 93,
+      "increase": 282,
+      "net_change": 189,
+      "node_type": "Attribute",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 310,
+      "affected_files": 48,
+      "after_count": 12588,
+      "before_count": 12446,
+      "decrease": 84,
+      "increase": 226,
+      "net_change": 142,
+      "node_type": "Arg",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 237,
+      "affected_files": 48,
+      "after_count": 10408,
+      "before_count": 10309,
+      "decrease": 69,
+      "increase": 168,
+      "net_change": 99,
+      "node_type": "Call",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 112,
+      "affected_files": 46,
+      "after_count": 4261,
+      "before_count": 4221,
+      "decrease": 36,
+      "increase": 76,
+      "net_change": 40,
+      "node_type": "Assign",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 75,
+      "affected_files": 30,
+      "after_count": 2417,
+      "before_count": 2384,
+      "decrease": 21,
+      "increase": 54,
+      "net_change": 33,
+      "node_type": "Comparison",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 62,
+      "affected_files": 25,
+      "after_count": 2521,
+      "before_count": 2477,
+      "decrease": 9,
+      "increase": 53,
+      "net_change": 44,
+      "node_type": "FunctionDef",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 62,
+      "affected_files": 25,
+      "after_count": 2560,
+      "before_count": 2516,
+      "decrease": 9,
+      "increase": 53,
+      "net_change": 44,
+      "node_type": "Parameters",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 61,
+      "affected_files": 25,
+      "after_count": 2771,
+      "before_count": 2724,
+      "decrease": 7,
+      "increase": 54,
+      "net_change": 47,
+      "node_type": "Param",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 56,
+      "affected_files": 28,
+      "after_count": 1298,
+      "before_count": 1266,
+      "decrease": 12,
+      "increase": 44,
+      "net_change": 32,
+      "node_type": "Subscript",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 49,
+      "affected_files": 15,
+      "after_count": 1917,
+      "before_count": 1896,
+      "decrease": 14,
+      "increase": 35,
+      "net_change": 21,
+      "node_type": "Assert",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 46,
+      "affected_files": 16,
+      "after_count": 1139,
+      "before_count": 1107,
+      "decrease": 7,
+      "increase": 39,
+      "net_change": 32,
+      "node_type": "Decorator",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 34,
+      "affected_files": 17,
+      "after_count": 1008,
+      "before_count": 996,
+      "decrease": 11,
+      "increase": 23,
+      "net_change": 12,
+      "node_type": "Return",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 27,
+      "affected_files": 19,
+      "after_count": 787,
+      "before_count": 782,
+      "decrease": 11,
+      "increase": 16,
+      "net_change": 5,
+      "node_type": "If",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 22,
+      "affected_files": 19,
+      "after_count": 603,
+      "before_count": 591,
+      "decrease": 5,
+      "increase": 17,
+      "net_change": 12,
+      "node_type": "ImportFrom",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 13,
+      "affected_files": 8,
+      "after_count": 88,
+      "before_count": 87,
+      "decrease": 6,
+      "increase": 7,
+      "net_change": 1,
+      "node_type": "FormattedString",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 10,
+      "affected_files": 9,
+      "after_count": 44,
+      "before_count": 36,
+      "decrease": 1,
+      "increase": 9,
+      "net_change": 8,
+      "node_type": "Import",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 9,
+      "affected_files": 8,
+      "after_count": 80,
+      "before_count": 71,
+      "decrease": 0,
+      "increase": 9,
+      "net_change": 9,
+      "node_type": "AnnAssign",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 9,
+      "affected_files": 7,
+      "after_count": 73,
+      "before_count": 72,
+      "decrease": 4,
+      "increase": 5,
+      "net_change": 1,
+      "node_type": "BinaryOperation",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 9,
+      "affected_files": 7,
+      "after_count": 49,
+      "before_count": 46,
+      "decrease": 3,
+      "increase": 6,
+      "net_change": 3,
+      "node_type": "Raise",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 8,
+      "affected_files": 7,
+      "after_count": 52,
+      "before_count": 50,
+      "decrease": 3,
+      "increase": 5,
+      "net_change": 2,
+      "node_type": "BooleanOperation",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 7,
+      "affected_files": 5,
+      "after_count": 57,
+      "before_count": 58,
+      "decrease": 4,
+      "increase": 3,
+      "net_change": -1,
+      "node_type": "ConcatenatedString",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 5,
+      "affected_files": 5,
+      "after_count": 31,
+      "before_count": 28,
+      "decrease": 1,
+      "increase": 4,
+      "net_change": 3,
+      "node_type": "ExceptHandler",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 5,
+      "affected_files": 4,
+      "after_count": 5,
+      "before_count": 6,
+      "decrease": 3,
+      "increase": 2,
+      "net_change": -1,
+      "node_type": "IfExp",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 5,
+      "affected_files": 5,
+      "after_count": 22,
+      "before_count": 21,
+      "decrease": 2,
+      "increase": 3,
+      "net_change": 1,
+      "node_type": "Try",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 5,
+      "affected_files": 3,
+      "after_count": 25,
+      "before_count": 22,
+      "decrease": 1,
+      "increase": 4,
+      "net_change": 3,
+      "node_type": "UnaryOperation",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 4,
+      "affected_files": 3,
+      "after_count": 6,
+      "before_count": 2,
+      "decrease": 0,
+      "increase": 4,
+      "net_change": 4,
+      "node_type": "While",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 4,
+      "affected_files": 4,
+      "after_count": 89,
+      "before_count": 85,
+      "decrease": 0,
+      "increase": 4,
+      "net_change": 4,
+      "node_type": "With",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 3,
+      "affected_files": 3,
+      "after_count": 27,
+      "before_count": 24,
+      "decrease": 0,
+      "increase": 3,
+      "net_change": 3,
+      "node_type": "For",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 3,
+      "affected_files": 3,
+      "after_count": 7,
+      "before_count": 10,
+      "decrease": 3,
+      "increase": 0,
+      "net_change": -3,
+      "node_type": "Pass",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 0,
+      "before_count": 1,
+      "decrease": 1,
+      "increase": 0,
+      "net_change": -1,
+      "node_type": "AugAssign",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 0,
+      "before_count": 1,
+      "decrease": 1,
+      "increase": 0,
+      "net_change": -1,
+      "node_type": "ClassDef",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 5,
+      "before_count": 4,
+      "decrease": 0,
+      "increase": 1,
+      "net_change": 1,
+      "node_type": "Yield",
+      "repository": "Flask"
+    },
+    {
+      "absolute_change": 678,
+      "affected_files": 52,
+      "after_count": 94867,
+      "before_count": 94643,
+      "decrease": 227,
+      "increase": 451,
+      "net_change": 224,
+      "node_type": "Name",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 171,
+      "affected_files": 32,
+      "after_count": 15549,
+      "before_count": 15482,
+      "decrease": 52,
+      "increase": 119,
+      "net_change": 67,
+      "node_type": "Arg",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 144,
+      "affected_files": 28,
+      "after_count": 13846,
+      "before_count": 13830,
+      "decrease": 64,
+      "increase": 80,
+      "net_change": 16,
+      "node_type": "Attribute",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 126,
+      "affected_files": 31,
+      "after_count": 12139,
+      "before_count": 12095,
+      "decrease": 41,
+      "increase": 85,
+      "net_change": 44,
+      "node_type": "Call",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 71,
+      "affected_files": 24,
+      "after_count": 6288,
+      "before_count": 6263,
+      "decrease": 23,
+      "increase": 48,
+      "net_change": 25,
+      "node_type": "Assign",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 36,
+      "affected_files": 13,
+      "after_count": 2945,
+      "before_count": 2915,
+      "decrease": 3,
+      "increase": 33,
+      "net_change": 30,
+      "node_type": "Param",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 24,
+      "affected_files": 16,
+      "after_count": 2477,
+      "before_count": 2471,
+      "decrease": 9,
+      "increase": 15,
+      "net_change": 6,
+      "node_type": "Comparison",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 22,
+      "affected_files": 12,
+      "after_count": 2666,
+      "before_count": 2658,
+      "decrease": 7,
+      "increase": 15,
+      "net_change": 8,
+      "node_type": "Assert",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 22,
+      "affected_files": 10,
+      "after_count": 381,
+      "before_count": 367,
+      "decrease": 4,
+      "increase": 18,
+      "net_change": 14,
+      "node_type": "With",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 21,
+      "affected_files": 14,
+      "after_count": 1878,
+      "before_count": 1865,
+      "decrease": 4,
+      "increase": 17,
+      "net_change": 13,
+      "node_type": "FunctionDef",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 21,
+      "affected_files": 14,
+      "after_count": 1896,
+      "before_count": 1883,
+      "decrease": 4,
+      "increase": 17,
+      "net_change": 13,
+      "node_type": "Parameters",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 19,
+      "affected_files": 8,
+      "after_count": 254,
+      "before_count": 263,
+      "decrease": 14,
+      "increase": 5,
+      "net_change": -9,
+      "node_type": "BinaryOperation",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 19,
+      "affected_files": 13,
+      "after_count": 765,
+      "before_count": 758,
+      "decrease": 6,
+      "increase": 13,
+      "net_change": 7,
+      "node_type": "If",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 17,
+      "affected_files": 13,
+      "after_count": 182,
+      "before_count": 183,
+      "decrease": 9,
+      "increase": 8,
+      "net_change": -1,
+      "node_type": "ImportFrom",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 15,
+      "affected_files": 9,
+      "after_count": 672,
+      "before_count": 675,
+      "decrease": 9,
+      "increase": 6,
+      "net_change": -3,
+      "node_type": "Subscript",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 8,
+      "affected_files": 5,
+      "after_count": 68,
+      "before_count": 68,
+      "decrease": 4,
+      "increase": 4,
+      "net_change": 0,
+      "node_type": "ConcatenatedString",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 8,
+      "affected_files": 4,
+      "after_count": 34,
+      "before_count": 26,
+      "decrease": 0,
+      "increase": 8,
+      "net_change": 8,
+      "node_type": "FormattedString",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 8,
+      "affected_files": 6,
+      "after_count": 103,
+      "before_count": 97,
+      "decrease": 1,
+      "increase": 7,
+      "net_change": 6,
+      "node_type": "Raise",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 6,
+      "affected_files": 6,
+      "after_count": 69,
+      "before_count": 69,
+      "decrease": 3,
+      "increase": 3,
+      "net_change": 0,
+      "node_type": "ExceptHandler",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 6,
+      "affected_files": 5,
+      "after_count": 187,
+      "before_count": 183,
+      "decrease": 1,
+      "increase": 5,
+      "net_change": 4,
+      "node_type": "Return",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 5,
+      "affected_files": 5,
+      "after_count": 122,
+      "before_count": 117,
+      "decrease": 0,
+      "increase": 5,
+      "net_change": 5,
+      "node_type": "BooleanOperation",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 5,
+      "affected_files": 5,
+      "after_count": 43,
+      "before_count": 44,
+      "decrease": 3,
+      "increase": 2,
+      "net_change": -1,
+      "node_type": "Try",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 4,
+      "affected_files": 4,
+      "after_count": 50,
+      "before_count": 48,
+      "decrease": 1,
+      "increase": 3,
+      "net_change": 2,
+      "node_type": "UnaryOperation",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 3,
+      "affected_files": 3,
+      "after_count": 61,
+      "before_count": 58,
+      "decrease": 0,
+      "increase": 3,
+      "net_change": 3,
+      "node_type": "ClassDef",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 2,
+      "affected_files": 1,
+      "after_count": 2,
+      "before_count": 4,
+      "decrease": 2,
+      "increase": 0,
+      "net_change": -2,
+      "node_type": "For",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 2,
+      "affected_files": 2,
+      "after_count": 8,
+      "before_count": 6,
+      "decrease": 0,
+      "increase": 2,
+      "net_change": 2,
+      "node_type": "Import",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 49,
+      "before_count": 50,
+      "decrease": 1,
+      "increase": 0,
+      "net_change": -1,
+      "node_type": "AnnAssign",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 4,
+      "before_count": 3,
+      "decrease": 0,
+      "increase": 1,
+      "net_change": 1,
+      "node_type": "Break",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 33,
+      "before_count": 32,
+      "decrease": 0,
+      "increase": 1,
+      "net_change": 1,
+      "node_type": "Decorator",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 1,
+      "before_count": 0,
+      "decrease": 0,
+      "increase": 1,
+      "net_change": 1,
+      "node_type": "NamedExpr",
+      "repository": "requests"
+    },
+    {
+      "absolute_change": 1,
+      "affected_files": 1,
+      "after_count": 0,
+      "before_count": 1,
+      "decrease": 1,
+      "increase": 0,
+      "net_change": -1,
+      "node_type": "Pass",
+      "repository": "requests"
+    }
+  ],
+  "ast_scope_summary": [
+    {
+      "absolute_change": 987,
+      "affected_files": 61,
+      "repository": "Flask",
+      "scope": "source"
+    },
+    {
+      "absolute_change": 1808,
+      "affected_files": 28,
+      "repository": "Flask",
+      "scope": "tests"
+    },
+    {
+      "absolute_change": 632,
+      "affected_files": 33,
+      "repository": "requests",
+      "scope": "source"
+    },
+    {
+      "absolute_change": 836,
+      "affected_files": 20,
+      "repository": "requests",
+      "scope": "tests"
+    }
+  ],
+  "ast_summary": [
+    {
+      "analyzed_file_success_rate_percent": 100.0,
+      "analyzed_files": 131,
+      "analyzed_fix_commits": 80,
+      "changed_node_types": 33,
+      "decode_failures": 0,
+      "fix_commits_with_python_changes": 80,
+      "parse_failures": 0,
+      "python_file_changes": 131,
+      "repository": "Flask",
+      "selected_fix_commits": 162,
+      "skipped_merge_commits": 85,
+      "skipped_root_commits": 0,
+      "total_absolute_change": 2795,
+      "total_fix_commits": 247
+    },
+    {
+      "analyzed_file_success_rate_percent": 100.0,
+      "analyzed_files": 87,
+      "analyzed_fix_commits": 45,
+      "changed_node_types": 31,
+      "decode_failures": 0,
+      "fix_commits_with_python_changes": 45,
+      "parse_failures": 0,
+      "python_file_changes": 87,
+      "repository": "requests",
+      "selected_fix_commits": 77,
+      "skipped_merge_commits": 22,
+      "skipped_root_commits": 0,
+      "total_absolute_change": 1468,
+      "total_fix_commits": 99
+    }
+  ],
+  "commit_summary": [
+    {
+      "author_emails": 215,
+      "commits": 1767,
+      "deletions": 37278,
+      "file_changes": 3049,
+      "first_commit": "2020-02-06T18:52:59+00:00",
+      "fix_commits": 247,
+      "fix_ratio_percent": 13.98,
+      "insertions": 40576,
+      "last_commit": "2026-10-30T15:05:20+00:00",
+      "merge_commits": 733,
+      "non_merge_commits": 1034,
+      "repository": "Flask"
+    },
+    {
+      "author_emails": 159,
+      "commits": 574,
+      "deletions": 13431,
+      "file_changes": 966,
+      "first_commit": "2020-01-06T09:24:02+00:00",
+      "fix_commits": 99,
+      "fix_ratio_percent": 17.25,
+      "insertions": 15651,
+      "last_commit": "2026-12-03T22:56:05+00:00",
+      "merge_commits": 120,
+      "non_merge_commits": 454,
+      "repository": "requests"
+    }
+  ],
+  "commits_by_month": [
+    {
+      "commits": 9,
+      "fix_commits": 2,
+      "month": "2020-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 45,
+      "fix_commits": 7,
+      "month": "2020-02",
+      "repository": "Flask"
+    },
+    {
+      "commits": 16,
+      "fix_commits": 4,
+      "month": "2020-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 13,
+      "fix_commits": 2,
+      "month": "2020-03",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2020-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 33,
+      "fix_commits": 1,
+      "month": "2020-04",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 2,
+      "month": "2020-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 11,
+      "fix_commits": 1,
+      "month": "2020-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 2,
+      "month": "2020-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 34,
+      "fix_commits": 2,
+      "month": "2020-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "fix_commits": 1,
+      "month": "2020-06",
+      "repository": "requests"
+    },
+    {
+      "commits": 58,
+      "fix_commits": 7,
+      "month": "2020-07",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2020-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 20,
+      "fix_commits": 6,
+      "month": "2020-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "fix_commits": 0,
+      "month": "2020-08",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "fix_commits": 1,
+      "month": "2020-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2020-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 12,
+      "fix_commits": 1,
+      "month": "2020-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2020-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 26,
+      "fix_commits": 2,
+      "month": "2020-11",
+      "repository": "Flask"
+    },
+    {
+      "commits": 17,
+      "fix_commits": 2,
+      "month": "2020-11",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 1,
+      "month": "2020-12",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 0,
+      "month": "2020-12",
+      "repository": "requests"
+    },
+    {
+      "commits": 25,
+      "fix_commits": 2,
+      "month": "2021-01",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 1,
+      "month": "2021-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 45,
+      "fix_commits": 3,
+      "month": "2021-02",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 1,
+      "month": "2021-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 23,
+      "fix_commits": 2,
+      "month": "2021-03",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "fix_commits": 0,
+      "month": "2021-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 54,
+      "fix_commits": 6,
+      "month": "2021-04",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 1,
+      "month": "2021-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 114,
+      "fix_commits": 25,
+      "month": "2021-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2021-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 24,
+      "fix_commits": 6,
+      "month": "2021-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 1,
+      "month": "2021-06",
+      "repository": "requests"
+    },
+    {
+      "commits": 20,
+      "fix_commits": 5,
+      "month": "2021-07",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "fix_commits": 3,
+      "month": "2021-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 42,
+      "fix_commits": 2,
+      "month": "2021-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "fix_commits": 3,
+      "month": "2021-08",
+      "repository": "requests"
+    },
+    {
+      "commits": 17,
+      "fix_commits": 4,
+      "month": "2021-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 1,
+      "month": "2021-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 31,
+      "fix_commits": 13,
+      "month": "2021-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2021-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 40,
+      "fix_commits": 2,
+      "month": "2021-11",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "fix_commits": 1,
+      "month": "2021-11",
+      "repository": "requests"
+    },
+    {
+      "commits": 23,
+      "fix_commits": 6,
+      "month": "2021-12",
+      "repository": "Flask"
+    },
+    {
+      "commits": 15,
+      "fix_commits": 2,
+      "month": "2021-12",
+      "repository": "requests"
+    },
+    {
+      "commits": 12,
+      "fix_commits": 0,
+      "month": "2022-01",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "fix_commits": 4,
+      "month": "2022-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 27,
+      "fix_commits": 3,
+      "month": "2022-02",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "fix_commits": 3,
+      "month": "2022-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 37,
+      "fix_commits": 2,
+      "month": "2022-03",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 1,
+      "month": "2022-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 33,
+      "fix_commits": 3,
+      "month": "2022-04",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2022-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 43,
+      "fix_commits": 3,
+      "month": "2022-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 2,
+      "month": "2022-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 55,
+      "fix_commits": 5,
+      "month": "2022-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "fix_commits": 2,
+      "month": "2022-06",
+      "repository": "requests"
+    },
+    {
+      "commits": 55,
+      "fix_commits": 5,
+      "month": "2022-07",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2022-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 56,
+      "fix_commits": 14,
+      "month": "2022-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "fix_commits": 3,
+      "month": "2022-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 2,
+      "month": "2022-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 3,
+      "month": "2022-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 0,
+      "month": "2022-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 10,
+      "fix_commits": 4,
+      "month": "2022-11",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2022-11",
+      "repository": "requests"
+    },
+    {
+      "commits": 26,
+      "fix_commits": 7,
+      "month": "2022-12",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2022-12",
+      "repository": "requests"
+    },
+    {
+      "commits": 21,
+      "fix_commits": 4,
+      "month": "2023-01",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 1,
+      "month": "2023-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 43,
+      "fix_commits": 8,
+      "month": "2023-02",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2023-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 16,
+      "fix_commits": 0,
+      "month": "2023-03",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 0,
+      "month": "2023-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 63,
+      "fix_commits": 5,
+      "month": "2023-04",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "fix_commits": 1,
+      "month": "2023-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 41,
+      "fix_commits": 3,
+      "month": "2023-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 2,
+      "month": "2023-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 38,
+      "fix_commits": 4,
+      "month": "2023-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 1,
+      "month": "2023-06",
+      "repository": "requests"
+    },
+    {
+      "commits": 12,
+      "fix_commits": 0,
+      "month": "2023-07",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2023-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 39,
+      "fix_commits": 2,
+      "month": "2023-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 23,
+      "fix_commits": 2,
+      "month": "2023-08",
+      "repository": "requests"
+    },
+    {
+      "commits": 10,
+      "fix_commits": 1,
+      "month": "2023-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "fix_commits": 0,
+      "month": "2023-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 3,
+      "month": "2023-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "fix_commits": 1,
+      "month": "2023-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 21,
+      "fix_commits": 2,
+      "month": "2023-11",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "fix_commits": 5,
+      "month": "2023-11",
+      "repository": "requests"
+    },
+    {
+      "commits": 13,
+      "fix_commits": 2,
+      "month": "2023-12",
+      "repository": "Flask"
+    },
+    {
+      "commits": 22,
+      "fix_commits": 9,
+      "month": "2023-12",
+      "repository": "requests"
+    },
+    {
+      "commits": 17,
+      "fix_commits": 3,
+      "month": "2024-01",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 1,
+      "month": "2024-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 15,
+      "fix_commits": 4,
+      "month": "2024-02",
+      "repository": "Flask"
+    },
+    {
+      "commits": 22,
+      "fix_commits": 5,
+      "month": "2024-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 5,
+      "month": "2024-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 24,
+      "fix_commits": 1,
+      "month": "2024-04",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "fix_commits": 2,
+      "month": "2024-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 21,
+      "fix_commits": 3,
+      "month": "2024-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 18,
+      "fix_commits": 1,
+      "month": "2024-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 0,
+      "month": "2024-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "fix_commits": 1,
+      "month": "2024-07",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "fix_commits": 0,
+      "month": "2024-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 15,
+      "fix_commits": 2,
+      "month": "2024-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2024-08",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 1,
+      "month": "2024-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "fix_commits": 0,
+      "month": "2024-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 22,
+      "fix_commits": 6,
+      "month": "2024-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 0,
+      "month": "2024-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 37,
+      "fix_commits": 6,
+      "month": "2024-11",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 1,
+      "month": "2024-11",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2024-12",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2025-01",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2025-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 14,
+      "fix_commits": 2,
+      "month": "2025-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 20,
+      "fix_commits": 3,
+      "month": "2025-03",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "fix_commits": 0,
+      "month": "2025-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 0,
+      "month": "2025-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 15,
+      "fix_commits": 5,
+      "month": "2025-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 1,
+      "month": "2025-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 14,
+      "fix_commits": 0,
+      "month": "2025-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "fix_commits": 2,
+      "month": "2025-06",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2025-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 23,
+      "fix_commits": 1,
+      "month": "2025-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 0,
+      "month": "2025-08",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "fix_commits": 0,
+      "month": "2025-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2025-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 1,
+      "month": "2025-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2025-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "fix_commits": 0,
+      "month": "2025-11",
+      "repository": "Flask"
+    },
+    {
+      "commits": 23,
+      "fix_commits": 3,
+      "month": "2026-01",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "fix_commits": 1,
+      "month": "2026-01",
+      "repository": "requests"
+    },
+    {
+      "commits": 17,
+      "fix_commits": 4,
+      "month": "2026-02",
+      "repository": "Flask"
+    },
+    {
+      "commits": 14,
+      "fix_commits": 1,
+      "month": "2026-02",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "fix_commits": 0,
+      "month": "2026-03",
+      "repository": "Flask"
+    },
+    {
+      "commits": 20,
+      "fix_commits": 5,
+      "month": "2026-03",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 1,
+      "month": "2026-04",
+      "repository": "Flask"
+    },
+    {
+      "commits": 18,
+      "fix_commits": 2,
+      "month": "2026-04",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "fix_commits": 0,
+      "month": "2026-05",
+      "repository": "Flask"
+    },
+    {
+      "commits": 24,
+      "fix_commits": 4,
+      "month": "2026-05",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2026-06",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "fix_commits": 2,
+      "month": "2026-06",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2026-07",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "fix_commits": 1,
+      "month": "2026-07",
+      "repository": "requests"
+    },
+    {
+      "commits": 11,
+      "fix_commits": 4,
+      "month": "2026-08",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "fix_commits": 0,
+      "month": "2026-08",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 1,
+      "month": "2026-09",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "fix_commits": 0,
+      "month": "2026-09",
+      "repository": "requests"
+    },
+    {
+      "commits": 9,
+      "fix_commits": 4,
+      "month": "2026-10",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2026-10",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "fix_commits": 0,
+      "month": "2026-12",
+      "repository": "requests"
+    }
+  ],
+  "commits_by_weekday": [
+    {
+      "commits": 304,
+      "repository": "Flask",
+      "weekday": "Mon",
+      "weekday_number": 1
+    },
+    {
+      "commits": 353,
+      "repository": "Flask",
+      "weekday": "Tue",
+      "weekday_number": 2
+    },
+    {
+      "commits": 263,
+      "repository": "Flask",
+      "weekday": "Wed",
+      "weekday_number": 3
+    },
+    {
+      "commits": 242,
+      "repository": "Flask",
+      "weekday": "Thu",
+      "weekday_number": 4
+    },
+    {
+      "commits": 268,
+      "repository": "Flask",
+      "weekday": "Fri",
+      "weekday_number": 5
+    },
+    {
+      "commits": 175,
+      "repository": "Flask",
+      "weekday": "Sat",
+      "weekday_number": 6
+    },
+    {
+      "commits": 162,
+      "repository": "Flask",
+      "weekday": "Sun",
+      "weekday_number": 7
+    },
+    {
+      "commits": 132,
+      "repository": "requests",
+      "weekday": "Mon",
+      "weekday_number": 1
+    },
+    {
+      "commits": 73,
+      "repository": "requests",
+      "weekday": "Tue",
+      "weekday_number": 2
+    },
+    {
+      "commits": 129,
+      "repository": "requests",
+      "weekday": "Wed",
+      "weekday_number": 3
+    },
+    {
+      "commits": 59,
+      "repository": "requests",
+      "weekday": "Thu",
+      "weekday_number": 4
+    },
+    {
+      "commits": 75,
+      "repository": "requests",
+      "weekday": "Fri",
+      "weekday_number": 5
+    },
+    {
+      "commits": 67,
+      "repository": "requests",
+      "weekday": "Sat",
+      "weekday_number": 6
+    },
+    {
+      "commits": 39,
+      "repository": "requests",
+      "weekday": "Sun",
+      "weekday_number": 7
+    }
+  ],
+  "commits_by_year": [
+    {
+      "commits": 264,
+      "fix_commits": 31,
+      "repository": "Flask",
+      "year": 2020
+    },
+    {
+      "commits": 90,
+      "fix_commits": 13,
+      "repository": "requests",
+      "year": 2020
+    },
+    {
+      "commits": 458,
+      "fix_commits": 76,
+      "repository": "Flask",
+      "year": 2021
+    },
+    {
+      "commits": 72,
+      "fix_commits": 14,
+      "repository": "requests",
+      "year": 2021
+    },
+    {
+      "commits": 369,
+      "fix_commits": 52,
+      "repository": "Flask",
+      "year": 2022
+    },
+    {
+      "commits": 50,
+      "fix_commits": 14,
+      "repository": "requests",
+      "year": 2022
+    },
+    {
+      "commits": 324,
+      "fix_commits": 34,
+      "repository": "Flask",
+      "year": 2023
+    },
+    {
+      "commits": 102,
+      "fix_commits": 22,
+      "repository": "requests",
+      "year": 2023
+    },
+    {
+      "commits": 172,
+      "fix_commits": 27,
+      "repository": "Flask",
+      "year": 2024
+    },
+    {
+      "commits": 86,
+      "fix_commits": 15,
+      "repository": "requests",
+      "year": 2024
+    },
+    {
+      "commits": 90,
+      "fix_commits": 10,
+      "repository": "Flask",
+      "year": 2025
+    },
+    {
+      "commits": 56,
+      "fix_commits": 5,
+      "repository": "requests",
+      "year": 2025
+    },
+    {
+      "commits": 90,
+      "fix_commits": 17,
+      "repository": "Flask",
+      "year": 2026
+    },
+    {
+      "commits": 118,
+      "fix_commits": 16,
+      "repository": "requests",
+      "year": 2026
+    }
+  ],
+  "dataset_files": {
+    "ast_change_rows": 935,
+    "ast_file_rows": 218,
+    "commit_rows": 2341,
+    "file_change_rows": 4015
+  },
+  "exported_at": "2026-12-20T09:50:10.277096+00:00",
+  "repositories": [
+    {
+      "head_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "local_path": "/tmp/qwerty-repositories/Flask",
+      "name": "Flask",
+      "rev": "main",
+      "run_id": "20261220T074827Z-d451d5f3",
+      "url": "https://github.com/pallets/flask.git"
+    },
+    {
+      "head_sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "local_path": "/tmp/qwerty-repositories/requests",
+      "name": "requests",
+      "rev": "main",
+      "run_id": "20261220T074827Z-d451d5f3",
+      "url": "https://github.com/psf/requests.git"
+    }
+  ],
+  "run": {
+    "config": {
+      "max_commits": 0,
+      "repositories": [
+        {
+          "name": "requests",
+          "rev": "main",
+          "url": "https://github.com/psf/requests.git"
+        },
+        {
+          "name": "Flask",
+          "rev": "main",
+          "url": "https://github.com/pallets/flask.git"
+        }
+      ],
+      "since": "2020-01-01T00:00:00+00:00",
+      "until": "2026-12-20T23:59:59+00:00"
+    },
+    "created_at": "2026-12-20T07:48:27.987839+00:00",
+    "max_commits": 0,
+    "run_id": "20261220T074827Z-d451d5f3",
+    "since": "2020-01-01T00:00:00+00:00",
+    "until": "2026-12-20T23:59:59+00:00"
+  },
+  "top_authors": [
+    {
+      "author_email": "davidism@gmail.com",
+      "author_name": "David Lord",
+      "commits": 1181,
+      "deletions": 28291,
+      "fix_commits": 124,
+      "insertions": 27876,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "27856297+dependabot-preview[bot]@users.noreply.github.com",
+      "author_name": "dependabot-preview[bot]",
+      "commits": 91,
+      "deletions": 178,
+      "fix_commits": 1,
+      "insertions": 303,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "withlihui@gmail.com",
+      "author_name": "Grey Li",
+      "commits": 77,
+      "deletions": 268,
+      "fix_commits": 22,
+      "insertions": 748,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "49699333+dependabot[bot]@users.noreply.github.com",
+      "author_name": "dependabot[bot]",
+      "commits": 61,
+      "deletions": 222,
+      "fix_commits": 0,
+      "insertions": 223,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "philip.graham.jones@googlemail.com",
+      "author_name": "Phil Jones",
+      "commits": 48,
+      "deletions": 6083,
+      "fix_commits": 11,
+      "insertions": 7762,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "66853113+pre-commit-ci[bot]@users.noreply.github.com",
+      "author_name": "pre-commit-ci[bot]",
+      "commits": 39,
+      "deletions": 65,
+      "fix_commits": 3,
+      "insertions": 64,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jab@users.noreply.github.com",
+      "author_name": "Joshua Bronson",
+      "commits": 10,
+      "deletions": 3,
+      "fix_commits": 5,
+      "insertions": 46,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "armin.ronacher@active-4.com",
+      "author_name": "Armin Ronacher",
+      "commits": 8,
+      "deletions": 6,
+      "fix_commits": 1,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "adrian@planetcoding.net",
+      "author_name": "Adrian Moennich",
+      "commits": 6,
+      "deletions": 66,
+      "fix_commits": 1,
+      "insertions": 88,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "withyuxiaoy@gmail.com",
+      "author_name": "Frank Yu",
+      "commits": 6,
+      "deletions": 22,
+      "fix_commits": 1,
+      "insertions": 22,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ivanovmg@gmail.com",
+      "author_name": "Maxim G. Ivanov",
+      "commits": 5,
+      "deletions": 6,
+      "fix_commits": 4,
+      "insertions": 10,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ahedges@isi.edu",
+      "author_name": "Alex Hedges",
+      "commits": 4,
+      "deletions": 11,
+      "fix_commits": 1,
+      "insertions": 36,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "giordani.leonardo@gmail.com",
+      "author_name": "Leonardo Giordani",
+      "commits": 4,
+      "deletions": 14,
+      "fix_commits": 1,
+      "insertions": 9,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "pedrotorcattsoto@gmail.com",
+      "author_name": "Pedro Torcatt",
+      "commits": 4,
+      "deletions": 7,
+      "fix_commits": 3,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "candleindark@users.noreply.github.com",
+      "author_name": "Isaac To",
+      "commits": 3,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jackwardell@me.com",
+      "author_name": "jackwardell",
+      "commits": 3,
+      "deletions": 290,
+      "fix_commits": 0,
+      "insertions": 472,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kevin.kirsche@one.verizon.com",
+      "author_name": "Kevin Kirsche",
+      "commits": 3,
+      "deletions": 13,
+      "fix_commits": 1,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "shkrobov.yura@mail.ru",
+      "author_name": "Yourun-Proger",
+      "commits": 3,
+      "deletions": 6,
+      "fix_commits": 1,
+      "insertions": 34,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "53710895+ongopongo@users.noreply.github.com",
+      "author_name": "ongopongo",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 2,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "57943791+resistor-git@users.noreply.github.com",
+      "author_name": "Resistor-git",
+      "commits": 2,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "florianlap2@gmail.com",
+      "author_name": "MeViMo",
+      "commits": 2,
+      "deletions": 5,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "henry.kobin@gmail.com",
+      "author_name": "Henry Kobin",
+      "commits": 2,
+      "deletions": 5,
+      "fix_commits": 0,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jeff@jeffwidman.com",
+      "author_name": "Jeff Widman",
+      "commits": 2,
+      "deletions": 4,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jonah@freshidea.com",
+      "author_name": "Jonah Lawrence",
+      "commits": 2,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "laggardkernel@gmail.com",
+      "author_name": "laggardkernel",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "leandro.colombo@mercadolibre.com",
+      "author_name": "lecovi",
+      "commits": 2,
+      "deletions": 11,
+      "fix_commits": 0,
+      "insertions": 68,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "lukaszlapinski7@gmail.com",
+      "author_name": "lkk7",
+      "commits": 2,
+      "deletions": 5,
+      "fix_commits": 2,
+      "insertions": 23,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "m.a.hankinson@gmail.com",
+      "author_name": "hankhank10",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 20,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "m.heidelberg@cab.de",
+      "author_name": "Markus Heidelberg",
+      "commits": 2,
+      "deletions": 9,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mattc41190@gmail.com",
+      "author_name": "mattc41190",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "pamela.fox@gmail.com",
+      "author_name": "Pamela Fox",
+      "commits": 2,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "pascal@bayesimpact.org",
+      "author_name": "Pascal Corpet",
+      "commits": 2,
+      "deletions": 14,
+      "fix_commits": 0,
+      "insertions": 41,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "1032897296@qq.com",
+      "author_name": "Frank Yu",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "105151517+jamesmramm@users.noreply.github.com",
+      "author_name": "JamesMRamm",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "119289623+toolmoney@users.noreply.github.com",
+      "author_name": "ToolMoney",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "134919531+adityasah104@users.noreply.github.com",
+      "author_name": "ADITYA SAH",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "15948170+bebleo@users.noreply.github.com",
+      "author_name": "James Warne",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 11,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "2715782+bartbroere@users.noreply.github.com",
+      "author_name": "Bart Broere",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "32250137+tehbrian@users.noreply.github.com",
+      "author_name": "TehBrian",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "32316796+mhsmathew@users.noreply.github.com",
+      "author_name": "Mat Steininger",
+      "commits": 1,
+      "deletions": 45,
+      "fix_commits": 1,
+      "insertions": 45,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "36949679+awijaya22@users.noreply.github.com",
+      "author_name": "Angeline",
+      "commits": 1,
+      "deletions": 41,
+      "fix_commits": 0,
+      "insertions": 45,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "39418842+cheesecake87@users.noreply.github.com",
+      "author_name": "David",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "3nc0m0s12@gmail.com",
+      "author_name": "kurtatter",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "41950283+miquelvir@users.noreply.github.com",
+      "author_name": "miquelvir",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 1,
+      "insertions": 7,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "42198955+nick2202@users.noreply.github.com",
+      "author_name": "nick2202",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "425026+bre-17387639@users.noreply.github.com",
+      "author_name": "bre-17387639",
+      "commits": 1,
+      "deletions": 19,
+      "fix_commits": 1,
+      "insertions": 22,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "42730922+ebonnecab@users.noreply.github.com",
+      "author_name": "Ebonne Cabarrus",
+      "commits": 1,
+      "deletions": 288,
+      "fix_commits": 0,
+      "insertions": 245,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "44526468+oleksis@users.noreply.github.com",
+      "author_name": "Oleksis Fraga Menéndez",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "45117218+amrear@users.noreply.github.com",
+      "author_name": "Amirreza A",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "46051127+kaushikk25@users.noreply.github.com",
+      "author_name": "kaushik kothiya",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "47253116+isaacwoodruff@users.noreply.github.com",
+      "author_name": "Isaac Woodruff",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "50306448+bhushan-mohanraj@users.noreply.github.com",
+      "author_name": "Bhushan Mohanraj",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "52022020+coolcat467@users.noreply.github.com",
+      "author_name": "CoolCat467",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "54625981+uedvt359@users.noreply.github.com",
+      "author_name": "uedvt359",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 9,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "54715852+default-303@users.noreply.github.com",
+      "author_name": "default-303",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 1,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "55098699+emisargent@users.noreply.github.com",
+      "author_name": "emisargent",
+      "commits": 1,
+      "deletions": 38,
+      "fix_commits": 0,
+      "insertions": 75,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "5958168+waffle-stomper@users.noreply.github.com",
+      "author_name": "waffle-stomper",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "60752171+tautv@users.noreply.github.com",
+      "author_name": "tautv",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "60991609+moondial-pal@users.noreply.github.com",
+      "author_name": "Luis Palacios",
+      "commits": 1,
+      "deletions": 112,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "61205582+mindiell@users.noreply.github.com",
+      "author_name": "Mindiell",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "61922615+makonede@users.noreply.github.com",
+      "author_name": "Makonede",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "65047028+jaketanis@users.noreply.github.com",
+      "author_name": "Jake Tanis",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "685486+gultas@users.noreply.github.com",
+      "author_name": "martinamca",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "84430900+abhiramk6@users.noreply.github.com",
+      "author_name": "abhiram kamini",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "8884571+elliott-king@users.noreply.github.com",
+      "author_name": "Elliott King",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "9089037+dzcode@users.noreply.github.com",
+      "author_name": "dzcode",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 92,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "9142081+stat1c-void@users.noreply.github.com",
+      "author_name": "Sergei",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "adamdangoor@gmail.com",
+      "author_name": "Adam Dangoor",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ajayds2001@gmail.com",
+      "author_name": "default-303",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "akinolaemmanuel49@gmail.com",
+      "author_name": "Akinola Abiodun Emmanuel",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "alan@alanswenson.dev",
+      "author_name": "Alan Swenson",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "alex@strugee.net",
+      "author_name": "AJ Jordan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "alimirmohammad.1386@gmail.com",
+      "author_name": "Heisenberg",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "andrew@andrewjroth.com",
+      "author_name": "Andrew J Roth",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "andreyk.mad@gmail.com",
+      "author_name": "Andrii Kolomoiets",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "antoine.mathu@gmail.com",
+      "author_name": "AntoineMath",
+      "commits": 1,
+      "deletions": 5,
+      "fix_commits": 0,
+      "insertions": 23,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "arnout@bzzt.net",
+      "author_name": "Arnout Engelen",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "arthur.bressan@adroll.com",
+      "author_name": "Catarina Bressan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ashdeepode@gmail.com",
+      "author_name": "Deep R. Ode",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "auvipy@gmail.com",
+      "author_name": "Asif Saif Uddin",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "bbayles@gmail.com",
+      "author_name": "Bo Bayles",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ben@hubtech.tv",
+      "author_name": "Ben Huebscher",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "bogdan@opanchuk.net",
+      "author_name": "Bogdan Opanchuk",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 29,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "bojan@delic.rs",
+      "author_name": "Bojan Delić",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "brett.langdon@datadoghq.com",
+      "author_name": "brettlangdon",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 9,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "camnooten@gmail.com",
+      "author_name": "Cameron Dahl",
+      "commits": 1,
+      "deletions": 12,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "cclauss@me.com",
+      "author_name": "Christian Clauss",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 9,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "chanvinxiao@163.com",
+      "author_name": "Chenwei Xiao",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "chrisngyn99@gmail.com",
+      "author_name": "Christopher Nguyen",
+      "commits": 1,
+      "deletions": 7,
+      "fix_commits": 0,
+      "insertions": 15,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "citramon88@gmail.com",
+      "author_name": "Stanislav Bushuev",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "code@ares-macrotechnology.com",
+      "author_name": "black",
+      "commits": 1,
+      "deletions": 13,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "cody.j.b.scott@gmail.com",
+      "author_name": "Cody Scott",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "colin@recidiviz.org",
+      "author_name": "Colin Adams",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "cryptolabour@gmail.com",
+      "author_name": "Abdur-Rahmaan Janhangeer",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "danielbcbs2@gmail.com",
+      "author_name": "Daniel Isaac",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "dannysepler@gmail.com",
+      "author_name": "Danny Sepler",
+      "commits": 1,
+      "deletions": 27,
+      "fix_commits": 0,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "darcatron@gmail.com",
+      "author_name": "Mathurshan Vimalesvaran",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 20,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "decaz89@gmail.com",
+      "author_name": "Marat Sharafutdinov",
+      "commits": 1,
+      "deletions": 6,
+      "fix_commits": 1,
+      "insertions": 13,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "dillonb07dev@gmail.com",
+      "author_name": "Dillon Barnes",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "earlruby@users.noreply.github.com",
+      "author_name": "Earl C. Ruby III",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ebram96@gmail.com",
+      "author_name": "Ebram Shehata",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "elijahshellsanchez@outlook.com",
+      "author_name": "Elahi-cs",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "eloi@yaal.coop",
+      "author_name": "Éloi Rivard",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "eprigorodov@gmail.com",
+      "author_name": "Evgeny Prigorodov",
+      "commits": 1,
+      "deletions": 11,
+      "fix_commits": 0,
+      "insertions": 47,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "esadek@hotmail.com",
+      "author_name": "Emil Sadek",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "etpelletier93@hotmail.com",
+      "author_name": "EtiennePelletier",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "frostming@tencent.com",
+      "author_name": "frostming",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 14,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "girst@users.noreply.github.com",
+      "author_name": "girst",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "git@zr40.nl",
+      "author_name": "Matthijs van der Vleuten",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 15,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "grant.birkinbine@gmail.com",
+      "author_name": "Grant Birkinbine",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "gregory.pakosz@gmail.com",
+      "author_name": "Gregory Pakosz",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "gutianci@pwrd.com",
+      "author_name": "gutianci",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "gwatersdev@gmail.com",
+      "author_name": "George Waters",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hallacy@openai.com",
+      "author_name": "Chris Hallacy",
+      "commits": 1,
+      "deletions": 5,
+      "fix_commits": 0,
+      "insertions": 11,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hauntsaninja@gmail.com",
+      "author_name": "hauntsaninja",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hello@tiesjan.com",
+      "author_name": "Ties Jan Hefting",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hs@ox.cx",
+      "author_name": "Hynek Schlawack",
+      "commits": 1,
+      "deletions": 5,
+      "fix_commits": 1,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hugo_montenegro@g.harvard.edu",
+      "author_name": "Hugo Montenegro",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hugouf@hotmail.fr",
+      "author_name": "octopoulpe",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "huimingz12@outlook.com",
+      "author_name": "huimingz",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "hvn@familug.org",
+      "author_name": "Viet Hung Nguyen",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "info@martin-thoma.de",
+      "author_name": "Martin Thoma",
+      "commits": 1,
+      "deletions": 13,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "info@sebastian-hoeffner.de",
+      "author_name": "Sebastian Höffner",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "io@mintz.cc",
+      "author_name": "iomintz",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ivan.sushkov91@gmail.com",
+      "author_name": "Ivan Sushkov",
+      "commits": 1,
+      "deletions": 37,
+      "fix_commits": 0,
+      "insertions": 46,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "iztok@iztok-jr-fister.eu",
+      "author_name": "Iztok Fister Jr",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jabronson@gmail.com",
+      "author_name": "Joshua Bronson",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "james@reciperadar.com",
+      "author_name": "James Addison",
+      "commits": 1,
+      "deletions": 5,
+      "fix_commits": 1,
+      "insertions": 15,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jeenuv@gmail.com",
+      "author_name": "Jeenu Viswambharan",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jeroendevries@runbox.eu",
+      "author_name": "Jeroendevr",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jonathanglopez@gmail.com",
+      "author_name": "otherJL0",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 155,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "jordivandooren@gmail.com",
+      "author_name": "jordivandooren",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "juergen.gmach@googlemail.com",
+      "author_name": "Jürgen Gmach",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "justin@wealthsimple.com",
+      "author_name": "Justin Bull",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kadai0308@gmail.com",
+      "author_name": "kadai0308",
+      "commits": 1,
+      "deletions": 23,
+      "fix_commits": 0,
+      "insertions": 272,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kaichen120@gmail.com",
+      "author_name": "Kai Chen",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 19,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kangetsu121@gmail.com",
+      "author_name": "kangetsu121",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "karintou8710@gmail.com",
+      "author_name": "karintou8710",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "karunatata63@gmail.com",
+      "author_name": "Karuna Tata",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kev.kirsche+github@gmail.com",
+      "author_name": "Kevin Kirsche",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kevinanew@gmail.com",
+      "author_name": "kevinanew",
+      "commits": 1,
+      "deletions": 11,
+      "fix_commits": 0,
+      "insertions": 18,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kot-b-kbahte@yandex.ru",
+      "author_name": "kotvkvante",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kplauritzen@users.noreply.github.com",
+      "author_name": "Kasper Primdal Lauritzen",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "kylepollina@protonmail.com",
+      "author_name": "kylepollina",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "lars.moons@student.uantwerpen.be",
+      "author_name": "LarsMoons",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "latham@growers.ag",
+      "author_name": "Latham Fell",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "lblauvel@ucsc.edu",
+      "author_name": "DailyDreaming",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "lettow@humain-labs.com",
+      "author_name": "lettow-humain",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "lizardwine@hotmail.com",
+      "author_name": "lizard",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "m@sad.bz",
+      "author_name": "Dosenpfand",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mail@lucaswerkmeister.de",
+      "author_name": "Lucas Werkmeister",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "maksim.salau@gmail.com",
+      "author_name": "Maksim Salau",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mat.volfik@gmail.com",
+      "author_name": "Matěj Volf",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "matthias@mp42.de",
+      "author_name": "Matthias Paulsen",
+      "commits": 1,
+      "deletions": 26,
+      "fix_commits": 1,
+      "insertions": 105,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mavignau@gmail.com",
+      "author_name": "Maria Andrea Vignau",
+      "commits": 1,
+      "deletions": 9,
+      "fix_commits": 0,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "me@0upti.me",
+      "author_name": "K900",
+      "commits": 1,
+      "deletions": 6,
+      "fix_commits": 0,
+      "insertions": 15,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "me@rdil.rocks",
+      "author_name": "Reece Dunham",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "me@tobias.ws",
+      "author_name": "Tobias Sette",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mgorny@gentoo.org",
+      "author_name": "Michał Górny",
+      "commits": 1,
+      "deletions": 34,
+      "fix_commits": 0,
+      "insertions": 17,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mianghong@gmail.com",
+      "author_name": "Frost Ming",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "michael@confuzeus.com",
+      "author_name": "Josh Michael Karamuth",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 56,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mickael.guerin@getalma.eu",
+      "author_name": "Mickaël Guérin",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 33,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "miguel.grinberg@gmail.com",
+      "author_name": "Miguel Grinberg",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 34,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mirskiy@gmail.com",
+      "author_name": "Dan Mirsky",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mmmoniri77@gmail.com",
+      "author_name": "mohammad m. moniri",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mozhaevevgeny@gmail.com",
+      "author_name": "Evgeny Mozhaev",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 10,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "mpreble@indeed.com",
+      "author_name": "Matthew Preble",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 28,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "n@bbisen.com",
+      "author_name": "nabbisen",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "nagafeltf7@gmail.com",
+      "author_name": "na2shell",
+      "commits": 1,
+      "deletions": 12,
+      "fix_commits": 0,
+      "insertions": 26,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "nathan.brown@annalect.com",
+      "author_name": "Nathan Brown",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "nick@kocharhook.com",
+      "author_name": "Nick Kocharhook",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "nils@redhat.com",
+      "author_name": "Nils Philippsen",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "noviluni@gmail.com",
+      "author_name": "Marc Hernandez Cabot",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "numerlor@gmail.com",
+      "author_name": "Numerlor",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "oguzhancelikarslan@gmail.com",
+      "author_name": "Oğuzhan Çelikarslan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "oleksis.fraga@gmail.com",
+      "author_name": "oleksis",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "oliver.margetts@gmail.com",
+      "author_name": "olliemath",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 12,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "pavithra.25cs@licet.ac.in",
+      "author_name": "pavithra",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 10,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "pedroob221@gmail.com",
+      "author_name": "Pedro Lourenço",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "petergeorgekritikos@gmail.com",
+      "author_name": "Peter G Kritikos",
+      "commits": 1,
+      "deletions": 13,
+      "fix_commits": 0,
+      "insertions": 13,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "pg1992@users.noreply.github.com",
+      "author_name": "Pedro Guilherme S. Moreira",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "philipp.rohde@tib.eu",
+      "author_name": "Philipp Rohde",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "psanders1@gmail.com",
+      "author_name": "Paul Sanders",
+      "commits": 1,
+      "deletions": 15,
+      "fix_commits": 0,
+      "insertions": 15,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "public@plourenco.com",
+      "author_name": "Pedro Lourenço",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "qingpeng9802@gmail.com",
+      "author_name": "Qingpeng Li",
+      "commits": 1,
+      "deletions": 37,
+      "fix_commits": 0,
+      "insertions": 42,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "r04922101@ntu.edu.tw",
+      "author_name": "Tony Huang",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 10,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "rafa.vfierro@outlook.com",
+      "author_name": "Rafael Aviles",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "rao@grandperspective.de",
+      "author_name": "Badhreesh",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "rayanth@gmail.com",
+      "author_name": "rayanth",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "raymond.l.devries@gmail.com",
+      "author_name": "raymond-devries",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "rnevius@users.noreply.github.com",
+      "author_name": "Ryan Nevius",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "rohansalwan23@gmail.com",
+      "author_name": "Rohan salwan",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 16,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "ryucrosskey@gmail.com",
+      "author_name": "Ryuichi Watanabe",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "rzimmerdev@gmail.com",
+      "author_name": "Rafael Zimmer",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "s.bushuev@semrush.com",
+      "author_name": "Stanislav Bushuev",
+      "commits": 1,
+      "deletions": 13,
+      "fix_commits": 0,
+      "insertions": 13,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "salimonjamiu@yahoo.com",
+      "author_name": "Jamiu Salimon",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "sarthakchaudhary13@gmail.com",
+      "author_name": "Sarthak Vineet Kumar",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "satoshi.14ym@gmail.com",
+      "author_name": "owgreen",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "sblondon@users.noreply.github.com",
+      "author_name": "sblondon",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "sf@abilian.com",
+      "author_name": "Stefane Fermigier",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "shanavas.m2@gmail.com",
+      "author_name": "Shanavas M",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "sprutner@gmail.com",
+      "author_name": "Seth Rutner",
+      "commits": 1,
+      "deletions": 6,
+      "fix_commits": 1,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "subhajitsaha.formal@gmail.com",
+      "author_name": "subhajitsaha01",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "tero.vuotila@falcony.io",
+      "author_name": "Tero Vuotila",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "tim.hoagalnd@gmail.com",
+      "author_name": "Tim Hoagland",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 55,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "tir.karthi@gmail.com",
+      "author_name": "Karthikeyan Singaravelan",
+      "commits": 1,
+      "deletions": 7,
+      "fix_commits": 0,
+      "insertions": 8,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "tjrhines@gmail.com",
+      "author_name": "Thomas Rhines",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "tony.delanuez@gmail.com",
+      "author_name": "Tony De La Nuez",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 22,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "tushar.sadhwani000@gmail.com",
+      "author_name": "Tushar Sadhwani",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 13,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "wdscxsj@gmail.com",
+      "author_name": "Yang Yang",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "webknjaz@redhat.com",
+      "author_name": "Sviatoslav Sydorenko (Святослав Сидоренко)",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "yingshaoxo@users.noreply.github.com",
+      "author_name": "yingshaoxo",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "yk396@cornell.edu",
+      "author_name": "yk396",
+      "commits": 1,
+      "deletions": 495,
+      "fix_commits": 0,
+      "insertions": 473,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "yyanchiy@gmail.com",
+      "author_name": "WolframAlph",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "zhuangzhuang1988@gmail.com",
+      "author_name": "zhuangzhuang",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "Flask"
+    },
+    {
+      "author_email": "nate.prewitt@gmail.com",
+      "author_name": "Nate Prewitt",
+      "commits": 209,
+      "deletions": 11470,
+      "fix_commits": 26,
+      "insertions": 12029,
+      "repository": "requests"
+    },
+    {
+      "author_email": "graffatcolmingov@gmail.com",
+      "author_name": "Ian Stapleton Cordasco",
+      "commits": 74,
+      "deletions": 47,
+      "fix_commits": 18,
+      "insertions": 1221,
+      "repository": "requests"
+    },
+    {
+      "author_email": "49699333+dependabot[bot]@users.noreply.github.com",
+      "author_name": "dependabot[bot]",
+      "commits": 67,
+      "deletions": 182,
+      "fix_commits": 0,
+      "insertions": 182,
+      "repository": "requests"
+    },
+    {
+      "author_email": "tagrain@gmail.com",
+      "author_name": "Thomas Grainger",
+      "commits": 12,
+      "deletions": 16,
+      "fix_commits": 1,
+      "insertions": 18,
+      "repository": "requests"
+    },
+    {
+      "author_email": "sethmichaellarson@gmail.com",
+      "author_name": "Seth Michael Larson",
+      "commits": 9,
+      "deletions": 537,
+      "fix_commits": 0,
+      "insertions": 143,
+      "repository": "requests"
+    },
+    {
+      "author_email": "118899211+anupam-arista@users.noreply.github.com",
+      "author_name": "anupam-arista",
+      "commits": 7,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "elliot.ford@astrazeneca.com",
+      "author_name": "Elliot Ford",
+      "commits": 7,
+      "deletions": 9,
+      "fix_commits": 1,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "miketheman@gmail.com",
+      "author_name": "Mike Fiedler",
+      "commits": 5,
+      "deletions": 24,
+      "fix_commits": 1,
+      "insertions": 30,
+      "repository": "requests"
+    },
+    {
+      "author_email": "boris.verk@gmail.com",
+      "author_name": "Boris Verkhovskiy",
+      "commits": 4,
+      "deletions": 9,
+      "fix_commits": 1,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "cclauss@me.com",
+      "author_name": "Christian Clauss",
+      "commits": 4,
+      "deletions": 6,
+      "fix_commits": 1,
+      "insertions": 13,
+      "repository": "requests"
+    },
+    {
+      "author_email": "sylvain.marie@se.com",
+      "author_name": "Sylvain MARIE",
+      "commits": 4,
+      "deletions": 141,
+      "fix_commits": 0,
+      "insertions": 183,
+      "repository": "requests"
+    },
+    {
+      "author_email": "amkarn258@gmail.com",
+      "author_name": "mayank",
+      "commits": 3,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "requests"
+    },
+    {
+      "author_email": "atatuzuner61@gmail.com",
+      "author_name": "Ata Tuzuner",
+      "commits": 3,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 16,
+      "repository": "requests"
+    },
+    {
+      "author_email": "hugovk@users.noreply.github.com",
+      "author_name": "Hugo",
+      "commits": 3,
+      "deletions": 167,
+      "fix_commits": 0,
+      "insertions": 156,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jhammudoglu@gmail.com",
+      "author_name": "Joren Hammudoglu",
+      "commits": 3,
+      "deletions": 43,
+      "fix_commits": 1,
+      "insertions": 56,
+      "repository": "requests"
+    },
+    {
+      "author_email": "kevin.kirsche@one.verizon.com",
+      "author_name": "Kevin Kirsche",
+      "commits": 3,
+      "deletions": 12,
+      "fix_commits": 1,
+      "insertions": 7,
+      "repository": "requests"
+    },
+    {
+      "author_email": "167366979+allrob23@users.noreply.github.com",
+      "author_name": "Robin",
+      "commits": 2,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 27,
+      "repository": "requests"
+    },
+    {
+      "author_email": "3234522+dimitripapadopoulos@users.noreply.github.com",
+      "author_name": "Dimitri Papadopoulos Orfanos",
+      "commits": 2,
+      "deletions": 3,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "86739818+steveberdy@users.noreply.github.com",
+      "author_name": "Steve Berdy",
+      "commits": 2,
+      "deletions": 20,
+      "fix_commits": 1,
+      "insertions": 49,
+      "repository": "requests"
+    },
+    {
+      "author_email": "bbodenmiller@gmail.com",
+      "author_name": "Ben Bodenmiller",
+      "commits": 2,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "birdsee@qq.com",
+      "author_name": "flysee",
+      "commits": 2,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 35,
+      "repository": "requests"
+    },
+    {
+      "author_email": "bruce.adams@acm.org",
+      "author_name": "Bruce Adams",
+      "commits": 2,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 20,
+      "repository": "requests"
+    },
+    {
+      "author_email": "bsauerwine@gmail.com",
+      "author_name": "Ben Li-Sauerwine",
+      "commits": 2,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 23,
+      "repository": "requests"
+    },
+    {
+      "author_email": "cjwatson@debian.org",
+      "author_name": "Colin Watson",
+      "commits": 2,
+      "deletions": 272,
+      "fix_commits": 1,
+      "insertions": 283,
+      "repository": "requests"
+    },
+    {
+      "author_email": "dan.blanchard@gmail.com",
+      "author_name": "Dan Blanchard",
+      "commits": 2,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "dblack@atlassian.com",
+      "author_name": "David Black",
+      "commits": 2,
+      "deletions": 9,
+      "fix_commits": 0,
+      "insertions": 11,
+      "repository": "requests"
+    },
+    {
+      "author_email": "johnsamuels1218@gmail.com",
+      "author_name": "John Samuels",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "mgorny@gentoo.org",
+      "author_name": "Michał Górny",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 7,
+      "repository": "requests"
+    },
+    {
+      "author_email": "nick@nawatts.com",
+      "author_name": "Nick Watts",
+      "commits": 2,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "quentin.pradet@gmail.com",
+      "author_name": "Quentin Pradet",
+      "commits": 2,
+      "deletions": 6,
+      "fix_commits": 0,
+      "insertions": 14,
+      "repository": "requests"
+    },
+    {
+      "author_email": "100655670+boahc077@users.noreply.github.com",
+      "author_name": "Ashish Kurmi",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 13,
+      "repository": "requests"
+    },
+    {
+      "author_email": "108201575+ch-iv@users.noreply.github.com",
+      "author_name": "ch-iv",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "111772900+eggsort@users.noreply.github.com",
+      "author_name": "eggsort",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "11884243+pszlazak@users.noreply.github.com",
+      "author_name": "Piotr Szlazak",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 11,
+      "repository": "requests"
+    },
+    {
+      "author_email": "136194555+m0d3v1@users.noreply.github.com",
+      "author_name": "m0d3v",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "13steinj@users.noreply.github.com",
+      "author_name": "13steinj",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "146688626+e8price@users.noreply.github.com",
+      "author_name": "Ethan Price",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "31830590+killerdevildog@users.noreply.github.com",
+      "author_name": "Quaylyn Rimer",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "32689837+yamac-kurtulus@users.noreply.github.com",
+      "author_name": "Yamac",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "39564496+syed-saif@users.noreply.github.com",
+      "author_name": "Syed Saifullah",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "40581230+anodo123@users.noreply.github.com",
+      "author_name": "AHMAD FAIZ",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "42208098+armangido@users.noreply.github.com",
+      "author_name": "Hans96",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "requests"
+    },
+    {
+      "author_email": "43097289+ae-mc@users.noreply.github.com",
+      "author_name": "Ae-Mc",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "requests"
+    },
+    {
+      "author_email": "47358379+tallalnparis4ev@users.noreply.github.com",
+      "author_name": "tallalnparis4ev",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 17,
+      "repository": "requests"
+    },
+    {
+      "author_email": "49500687+typhon8@users.noreply.github.com",
+      "author_name": "typhon8",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "52714809+chyzzqo2@users.noreply.github.com",
+      "author_name": "chyzzqo2",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 23,
+      "repository": "requests"
+    },
+    {
+      "author_email": "55189266+amkarn258@users.noreply.github.com",
+      "author_name": "amkarn258",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "65448395+duzhuoshanwai@users.noreply.github.com",
+      "author_name": "duzhuoshanwai",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "65482418+deedy5@users.noreply.github.com",
+      "author_name": "deedy5",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "70597936+zhu-yifang@users.noreply.github.com",
+      "author_name": "Yifang Zhu",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "73458493+davidshivaji@users.noreply.github.com",
+      "author_name": "davidshivaji",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "79589038+tl-hbk@users.noreply.github.com",
+      "author_name": "Thomas Lam",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 8,
+      "repository": "requests"
+    },
+    {
+      "author_email": "89785800+vashisthabhinav@users.noreply.github.com",
+      "author_name": "Abhinav Vashisth",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "abdullahselek@gmail.com",
+      "author_name": "Abdullah Selek",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "requests"
+    },
+    {
+      "author_email": "abhi_jha1995@rediffmail.com",
+      "author_name": "Abhishek Jha",
+      "commits": 1,
+      "deletions": 5,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "agubelu@users.noreply.github.com",
+      "author_name": "agubelu",
+      "commits": 1,
+      "deletions": 18,
+      "fix_commits": 0,
+      "insertions": 28,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ajorgens@amazon.com",
+      "author_name": "Andrew Jorgensen",
+      "commits": 1,
+      "deletions": 10,
+      "fix_commits": 0,
+      "insertions": 174,
+      "repository": "requests"
+    },
+    {
+      "author_email": "akay7@users.noreply.github.com",
+      "author_name": "Egor",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "alanyee@users.noreply.github.com",
+      "author_name": "Alan Yee",
+      "commits": 1,
+      "deletions": 7,
+      "fix_commits": 0,
+      "insertions": 9,
+      "repository": "requests"
+    },
+    {
+      "author_email": "aldbr@outlook.com",
+      "author_name": "aldbr",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "alessio.izzo86@gmail.com",
+      "author_name": "Alessio Izzo",
+      "commits": 1,
+      "deletions": 17,
+      "fix_commits": 0,
+      "insertions": 17,
+      "repository": "requests"
+    },
+    {
+      "author_email": "alexandre@ittner.com.br",
+      "author_name": "Alexandre Erwin Ittner",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 0,
+      "insertions": 8,
+      "repository": "requests"
+    },
+    {
+      "author_email": "andrewmwhite@gmail.com",
+      "author_name": "Andrew M. White",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "arthur.woimbee@gmail.com",
+      "author_name": "Arthur Woimbée",
+      "commits": 1,
+      "deletions": 8,
+      "fix_commits": 1,
+      "insertions": 20,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ash_github@firemirror.com",
+      "author_name": "Ash Berlin-Taylor",
+      "commits": 1,
+      "deletions": 27,
+      "fix_commits": 0,
+      "insertions": 119,
+      "repository": "requests"
+    },
+    {
+      "author_email": "bedr10_capacitacion@hotmail.com",
+      "author_name": "Dr Alex Mitre",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "bharatraghunthan9767@gmail.com",
+      "author_name": "Bharat Raghunathan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "branchevincent@gmail.com",
+      "author_name": "Branch Vincent",
+      "commits": 1,
+      "deletions": 26,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "requests"
+    },
+    {
+      "author_email": "browniebroke@users.noreply.github.com",
+      "author_name": "Bruno Alla",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "calle.svensson@zeta-two.com",
+      "author_name": "Calle Svensson",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "carruthm@gmail.com",
+      "author_name": "Matthew Carruth",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "chavithra@gmail.com",
+      "author_name": "Chavithra",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "chenpan9012@gmail.com",
+      "author_name": "cpzt",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "chris@withers.org",
+      "author_name": "Chris Withers",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "chrisriches42@gmail.com",
+      "author_name": "Chris Riches",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 7,
+      "repository": "requests"
+    },
+    {
+      "author_email": "contact@tiger-222.fr",
+      "author_name": "Mickaël Schoentgen",
+      "commits": 1,
+      "deletions": 38,
+      "fix_commits": 1,
+      "insertions": 44,
+      "repository": "requests"
+    },
+    {
+      "author_email": "daniel.garcia@suse.com",
+      "author_name": "danigm",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 31,
+      "repository": "requests"
+    },
+    {
+      "author_email": "david.hotham@microsoft.com",
+      "author_name": "David Hotham",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 22,
+      "repository": "requests"
+    },
+    {
+      "author_email": "david@glicksoftware.com",
+      "author_name": "David Glick",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "davidjosephcain@gmail.com",
+      "author_name": "David Cain",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "dejan@sanader.fr",
+      "author_name": "Dejan SANADER",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "dpa-github@aegee.org",
+      "author_name": "Дилян Палаузов",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 15,
+      "repository": "requests"
+    },
+    {
+      "author_email": "dust.rod@gmail.com",
+      "author_name": "Dustin Rodrigues",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ewdurbin@gmail.com",
+      "author_name": "Ernest W. Durbin III",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ferdnyc@gmail.com",
+      "author_name": "Frank Dana",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "framagie@gmail.com",
+      "author_name": "franekmagiera",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "francois@fmarier.org",
+      "author_name": "Francois Marier",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "frenzy.madness@gmail.com",
+      "author_name": "Lumír 'Frenzy' Balhar",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "gaborjbernat@gmail.com",
+      "author_name": "Bernát Gábor",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 18,
+      "repository": "requests"
+    },
+    {
+      "author_email": "girisagar46@gmail.com",
+      "author_name": "Sagar Giri",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "github@declined.dev",
+      "author_name": "Jeremy Cline",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "github@rodrigosilva.com",
+      "author_name": "Rodrigo Silva",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 8,
+      "repository": "requests"
+    },
+    {
+      "author_email": "grant.birkinbine@gmail.com",
+      "author_name": "Grant Birkinbine",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "grzegorz.dubicki@gmail.com",
+      "author_name": "Greg Dubicki",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "guanalbertjone@gmail.com",
+      "author_name": "XiaojueGuan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "hodbn@users.noreply.github.com",
+      "author_name": "hodbn",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 30,
+      "repository": "requests"
+    },
+    {
+      "author_email": "hswong3i@gmail.com",
+      "author_name": "Wong Hoi Sing Edison",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "info@aminvakil.com",
+      "author_name": "Amin Vakil",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "itsadok@gmail.com",
+      "author_name": "Israel Tsadok",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jaap.roes@gmail.com",
+      "author_name": "Jaap Roes",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jasonjoywinmorre@gmail.com",
+      "author_name": "reeko234",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jinqiangzhao2017@gmail.com",
+      "author_name": "Jonathan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jjmaldonis@gmail.com",
+      "author_name": "jason",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jkooker@gmail.com",
+      "author_name": "John Kooker",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jkshpai@gmail.com",
+      "author_name": "Jaikish Pai",
+      "commits": 1,
+      "deletions": 11,
+      "fix_commits": 1,
+      "insertions": 11,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jnhyperion@gmail.com",
+      "author_name": "Johnny.H",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "johnthagen@users.noreply.github.com",
+      "author_name": "johnthagen",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 5,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jonas.fonseca@gmail.com",
+      "author_name": "Jonas Fonseca",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jonas@livekit.io",
+      "author_name": "Jonas Schell",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "jorenvrancken@gmail.com",
+      "author_name": "Joren Vrancken",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "joshua.kp0812@gmail.com",
+      "author_name": "Joshua Kothapalle",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "kaartic.sivaraam+github@gmail.com",
+      "author_name": "Kaartic Sivaraam",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "kaeun@lightning.ai",
+      "author_name": "Kaeun Kim",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 1,
+      "insertions": 18,
+      "repository": "requests"
+    },
+    {
+      "author_email": "kartikchugh.kc@gmail.com",
+      "author_name": "Kartik Chugh",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "kev.kirsche+github@gmail.com",
+      "author_name": "Kevin Kirsche",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "kittenishkoko@gmail.com",
+      "author_name": "Coco Mishra",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "laggardkernel@users.noreply.github.com",
+      "author_name": "laggardkernel",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "requests"
+    },
+    {
+      "author_email": "lbalhar@redhat.com",
+      "author_name": "Lumir Balhar",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "loic.padier@gmail.com",
+      "author_name": "Loïc Pernod",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 14,
+      "repository": "requests"
+    },
+    {
+      "author_email": "magsen01@hotmail.fr",
+      "author_name": "Magsen (CD)",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "mail@bastimeyer.de",
+      "author_name": "Sebastian Meyer",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "markcbell@users.noreply.github.com",
+      "author_name": "Mark Bell",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 6,
+      "repository": "requests"
+    },
+    {
+      "author_email": "marmand68@gmail.com",
+      "author_name": "Matthew Armand",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 22,
+      "repository": "requests"
+    },
+    {
+      "author_email": "marwan@automne.me",
+      "author_name": "Marwan",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "mateusduboli@gmail.com",
+      "author_name": "Mateus Dubiela Oliveira",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 40,
+      "repository": "requests"
+    },
+    {
+      "author_email": "matt@eatsleeprepeat.net",
+      "author_name": "Matt Silverlock",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 19,
+      "repository": "requests"
+    },
+    {
+      "author_email": "matthew.feickert@cern.ch",
+      "author_name": "Matthew Feickert",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "mb@x14.nl",
+      "author_name": "Michiel W. Beijen",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "me@jakobheine.de",
+      "author_name": "jakobheine",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 0,
+      "repository": "requests"
+    },
+    {
+      "author_email": "miloslav.pojman@gmail.com",
+      "author_name": "Miloslav Pojman",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "miro@hroncok.cz",
+      "author_name": "Miro Hrončok",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "mondejar1994@gmail.com",
+      "author_name": "Álvaro Mondéjar",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "mpichette@apple.com",
+      "author_name": "Mathieu Pichette",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 0,
+      "insertions": 10,
+      "repository": "requests"
+    },
+    {
+      "author_email": "naorlivne@gmail.com",
+      "author_name": "Naor Livne",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ned@nedbatchelder.com",
+      "author_name": "Ned Batchelder",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "nick@ollien.com",
+      "author_name": "Nick Krichevsky",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "nicola.soranzo@earlham.ac.uk",
+      "author_name": "Nicola Soranzo",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 28,
+      "repository": "requests"
+    },
+    {
+      "author_email": "olivia@olivia.dev",
+      "author_name": "Olivia Crain",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "olivier.gayot@sigexec.com",
+      "author_name": "Olivier Gayot",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ousret@users.noreply.github.com",
+      "author_name": "TAHRI Ahmed R",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "peter@pdmccormick.com",
+      "author_name": "Peter David McCormick",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 0,
+      "insertions": 16,
+      "repository": "requests"
+    },
+    {
+      "author_email": "quentin@pradet.me",
+      "author_name": "Quentin Pradet",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 39,
+      "repository": "requests"
+    },
+    {
+      "author_email": "redowan.nafi@gmail.com",
+      "author_name": "Redowan Delowar",
+      "commits": 1,
+      "deletions": 6,
+      "fix_commits": 0,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "richard@vdberg.org",
+      "author_name": "Richard van den Berg",
+      "commits": 1,
+      "deletions": 10,
+      "fix_commits": 0,
+      "insertions": 11,
+      "repository": "requests"
+    },
+    {
+      "author_email": "rohan.santhoshkumar@googlemail.com",
+      "author_name": "rohan436",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "ruben.m.menke@gmail.com",
+      "author_name": "Ruben",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "s.lyapustin@gmail.com",
+      "author_name": "Sergey Lyapustin",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 1,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "seth.larson@elastic.co",
+      "author_name": "Seth Michael Larson",
+      "commits": 1,
+      "deletions": 6,
+      "fix_commits": 0,
+      "insertions": 14,
+      "repository": "requests"
+    },
+    {
+      "author_email": "sh@changeset.nyc",
+      "author_name": "Sumana Harihareswara",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 12,
+      "repository": "requests"
+    },
+    {
+      "author_email": "sha0160@protonmail.com",
+      "author_name": "sha016",
+      "commits": 1,
+      "deletions": 4,
+      "fix_commits": 0,
+      "insertions": 4,
+      "repository": "requests"
+    },
+    {
+      "author_email": "shadycuz@gmail.com",
+      "author_name": "Levi",
+      "commits": 1,
+      "deletions": 58,
+      "fix_commits": 1,
+      "insertions": 13,
+      "repository": "requests"
+    },
+    {
+      "author_email": "sourogts@gmail.com",
+      "author_name": "Shouro",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 0,
+      "insertions": 2,
+      "repository": "requests"
+    },
+    {
+      "author_email": "sumedhrao7@gmail.com",
+      "author_name": "sumedhrao7",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "swast@google.com",
+      "author_name": "Tim Sweña",
+      "commits": 1,
+      "deletions": 17,
+      "fix_commits": 0,
+      "insertions": 12,
+      "repository": "requests"
+    },
+    {
+      "author_email": "thomas.dehghani@gmail.com",
+      "author_name": "Thomas Dehghani",
+      "commits": 1,
+      "deletions": 0,
+      "fix_commits": 1,
+      "insertions": 20,
+      "repository": "requests"
+    },
+    {
+      "author_email": "tswast@gmail.com",
+      "author_name": "Tim Sweña (Swast)",
+      "commits": 1,
+      "deletions": 3,
+      "fix_commits": 1,
+      "insertions": 3,
+      "repository": "requests"
+    },
+    {
+      "author_email": "visgean@gmail.com",
+      "author_name": "Martin",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "volker.schaus@esa.int",
+      "author_name": "Volker Schaus",
+      "commits": 1,
+      "deletions": 1,
+      "fix_commits": 0,
+      "insertions": 1,
+      "repository": "requests"
+    },
+    {
+      "author_email": "zhukovaa90@gmail.com",
+      "author_name": "Alexander Zhukov",
+      "commits": 1,
+      "deletions": 2,
+      "fix_commits": 1,
+      "insertions": 2,
+      "repository": "requests"
+    }
+  ],
+  "top_files": [
+    {
+      "commits": 265,
+      "deletions": 332,
+      "insertions": 973,
+      "path": "CHANGES.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 133,
+      "deletions": 4174,
+      "insertions": 3416,
+      "path": "src/flask/app.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 130,
+      "deletions": 1186,
+      "insertions": 1275,
+      "path": "requirements/dev.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 97,
+      "deletions": 220,
+      "insertions": 200,
+      "path": ".pre-commit-config.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 86,
+      "deletions": 1413,
+      "insertions": 926,
+      "path": "src/flask/helpers.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 80,
+      "deletions": 366,
+      "insertions": 427,
+      "path": ".github/workflows/tests.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 70,
+      "deletions": 205,
+      "insertions": 196,
+      "path": "requirements/tests.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 68,
+      "deletions": 421,
+      "insertions": 420,
+      "path": "requirements/docs.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 63,
+      "deletions": 211,
+      "insertions": 191,
+      "path": "src/flask/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 61,
+      "deletions": 714,
+      "insertions": 869,
+      "path": "src/flask/cli.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 59,
+      "deletions": 326,
+      "insertions": 389,
+      "path": ".github/workflows/publish.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 59,
+      "deletions": 1327,
+      "insertions": 886,
+      "path": "src/flask/blueprints.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 58,
+      "deletions": 126,
+      "insertions": 419,
+      "path": "pyproject.toml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 57,
+      "deletions": 247,
+      "insertions": 244,
+      "path": "requirements/typing.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 57,
+      "deletions": 555,
+      "insertions": 598,
+      "path": "tests/test_basic.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 48,
+      "deletions": 1513,
+      "insertions": 1513,
+      "path": "src/flask/scaffold.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 42,
+      "deletions": 202,
+      "insertions": 126,
+      "path": "tox.ini",
+      "repository": "Flask"
+    },
+    {
+      "commits": 38,
+      "deletions": 313,
+      "insertions": 435,
+      "path": "docs/config.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 38,
+      "deletions": 537,
+      "insertions": 625,
+      "path": "src/flask/ctx.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 37,
+      "deletions": 362,
+      "insertions": 322,
+      "path": "docs/quickstart.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 37,
+      "deletions": 268,
+      "insertions": 302,
+      "path": "tests/test_cli.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 36,
+      "deletions": 286,
+      "insertions": 325,
+      "path": "src/flask/testing.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 33,
+      "deletions": 217,
+      "insertions": 211,
+      "path": "src/flask/sessions.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 29,
+      "deletions": 211,
+      "insertions": 464,
+      "path": "tests/test_blueprints.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 26,
+      "deletions": 730,
+      "insertions": 524,
+      "path": "src/flask/json/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 26,
+      "deletions": 98,
+      "insertions": 185,
+      "path": "src/flask/typing.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 25,
+      "deletions": 341,
+      "insertions": 216,
+      "path": "docs/api.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 22,
+      "deletions": 95,
+      "insertions": 128,
+      "path": ".github/workflows/lock.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 22,
+      "deletions": 725,
+      "insertions": 291,
+      "path": "CONTRIBUTING.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 22,
+      "deletions": 95,
+      "insertions": 213,
+      "path": "src/flask/wrappers.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 22,
+      "deletions": 4747,
+      "insertions": 7482,
+      "path": "uv.lock",
+      "repository": "Flask"
+    },
+    {
+      "commits": 21,
+      "deletions": 1423,
+      "insertions": 2440,
+      "path": "src/flask/sansio/app.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 21,
+      "deletions": 881,
+      "insertions": 215,
+      "path": "tests/test_helpers.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 21,
+      "deletions": 150,
+      "insertions": 100,
+      "path": "tests/test_testing.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 20,
+      "deletions": 365,
+      "insertions": 379,
+      "path": "docs/cli.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 20,
+      "deletions": 173,
+      "insertions": 239,
+      "path": "src/flask/config.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 19,
+      "deletions": 96,
+      "insertions": 125,
+      "path": ".github/workflows/pre-commit.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 19,
+      "deletions": 596,
+      "insertions": 822,
+      "path": "docs/errorhandling.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 19,
+      "deletions": 109,
+      "insertions": 29,
+      "path": "setup.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 19,
+      "deletions": 148,
+      "insertions": 217,
+      "path": "src/flask/templating.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 18,
+      "deletions": 134,
+      "insertions": 161,
+      "path": "src/flask/views.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 16,
+      "deletions": 38,
+      "insertions": 34,
+      "path": "docs/index.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 16,
+      "deletions": 55,
+      "insertions": 52,
+      "path": "requirements/build.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 16,
+      "deletions": 172,
+      "insertions": 100,
+      "path": "setup.cfg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 15,
+      "deletions": 30,
+      "insertions": 35,
+      "path": "docs/conf.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 15,
+      "deletions": 110,
+      "insertions": 67,
+      "path": "docs/installation.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 15,
+      "deletions": 77,
+      "insertions": 102,
+      "path": "docs/templating.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 14,
+      "deletions": 102,
+      "insertions": 128,
+      "path": "docs/server.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 14,
+      "deletions": 113,
+      "insertions": 109,
+      "path": "src/flask/debughelpers.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "deletions": 339,
+      "insertions": 309,
+      "path": "docs/extensiondev.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "deletions": 302,
+      "insertions": 43,
+      "path": "docs/reqcontext.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "deletions": 408,
+      "insertions": 265,
+      "path": "docs/testing.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "deletions": 67,
+      "insertions": 45,
+      "path": "requirements/tests-pallets-min.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "deletions": 178,
+      "insertions": 193,
+      "path": "src/flask/globals.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 13,
+      "deletions": 71,
+      "insertions": 118,
+      "path": "tests/test_config.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 33,
+      "insertions": 152,
+      "path": "docs/async-await.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 20,
+      "insertions": 20,
+      "path": "requirements/docs.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 24,
+      "insertions": 18,
+      "path": "requirements/tests-pallets-min.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 121,
+      "insertions": 334,
+      "path": "src/flask/json/provider.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 159,
+      "insertions": 69,
+      "path": "tests/conftest.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 40,
+      "insertions": 185,
+      "path": "tests/test_async.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 12,
+      "deletions": 165,
+      "insertions": 56,
+      "path": "tests/test_reqctx.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "deletions": 18,
+      "insertions": 32,
+      "path": ".readthedocs.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "deletions": 102,
+      "insertions": 201,
+      "path": "docs/debugging.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "deletions": 61,
+      "insertions": 97,
+      "path": "tests/test_appctx.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 11,
+      "deletions": 98,
+      "insertions": 66,
+      "path": "tests/test_instance_config.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "deletions": 16,
+      "insertions": 54,
+      "path": "docs/blueprints.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "deletions": 61,
+      "insertions": 42,
+      "path": "docs/tutorial/factory.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "deletions": 13,
+      "insertions": 13,
+      "path": "requirements/tests.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "deletions": 77,
+      "insertions": 95,
+      "path": "src/flask/json/tag.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 10,
+      "deletions": 139,
+      "insertions": 139,
+      "path": "tests/typing/typing_route.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "deletions": 62,
+      "insertions": 76,
+      "path": ".github/dependabot.yml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "deletions": 120,
+      "insertions": 148,
+      "path": "docs/appcontext.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "deletions": 48,
+      "insertions": 86,
+      "path": "docs/design.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "deletions": 132,
+      "insertions": 932,
+      "path": "src/flask/sansio/scaffold.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 9,
+      "deletions": 111,
+      "insertions": 457,
+      "path": "tests/test_json.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "deletions": 33,
+      "insertions": 92,
+      "path": "README.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "deletions": 91,
+      "insertions": 81,
+      "path": "docs/patterns/packages.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "deletions": 182,
+      "insertions": 269,
+      "path": "docs/views.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "deletions": 6,
+      "insertions": 47,
+      "path": "examples/javascript/pyproject.toml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "deletions": 23,
+      "insertions": 14,
+      "path": "examples/tutorial/README.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 8,
+      "deletions": 49,
+      "insertions": 19,
+      "path": "src/flask/logging.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 52,
+      "insertions": 22,
+      "path": ".gitignore",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 102,
+      "insertions": 22,
+      "path": "README.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 32,
+      "insertions": 75,
+      "path": "docs/deploying/index.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 74,
+      "insertions": 75,
+      "path": "docs/patterns/appfactories.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 40,
+      "insertions": 32,
+      "path": "docs/patterns/fileuploads.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 54,
+      "insertions": 70,
+      "path": "docs/patterns/streaming.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 24,
+      "insertions": 22,
+      "path": "docs/tutorial/tests.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 5,
+      "insertions": 30,
+      "path": "examples/celery/pyproject.toml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 12,
+      "insertions": 12,
+      "path": "requirements/dev.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 9,
+      "insertions": 9,
+      "path": "requirements/typing.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 21,
+      "insertions": 100,
+      "path": "tests/test_templating.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 7,
+      "deletions": 40,
+      "insertions": 59,
+      "path": "tests/test_views.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 63,
+      "insertions": 63,
+      "path": ".flake8",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 12,
+      "insertions": 4,
+      "path": "MANIFEST.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 210,
+      "insertions": 81,
+      "path": "docs/deploying/mod_wsgi.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 68,
+      "insertions": 138,
+      "path": "docs/deploying/uwsgi.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 9,
+      "insertions": 270,
+      "path": "docs/patterns/javascript.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 298,
+      "insertions": 38,
+      "path": "docs/security.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 52,
+      "insertions": 42,
+      "path": "docs/tutorial/deploy.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 59,
+      "insertions": 34,
+      "path": "docs/tutorial/install.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 20,
+      "insertions": 336,
+      "path": "docs/web-security.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 3,
+      "insertions": 51,
+      "path": "examples/tutorial/pyproject.toml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 129,
+      "insertions": 821,
+      "path": "src/flask/sansio/blueprints.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 76,
+      "insertions": 28,
+      "path": "src/flask/signals.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 80,
+      "insertions": 13,
+      "path": "tests/test_regression.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 40,
+      "insertions": 15,
+      "path": "tests/test_signals.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 6,
+      "deletions": 50,
+      "insertions": 48,
+      "path": "tests/typing/typing_app_decorators.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 46,
+      "insertions": 68,
+      "path": ".github/workflows/zizmor.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 5,
+      "insertions": 32,
+      "path": "docs/deploying/asgi.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 80,
+      "insertions": 88,
+      "path": "docs/deploying/eventlet.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 19,
+      "insertions": 14,
+      "path": "docs/patterns/sqlalchemy.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 54,
+      "insertions": 30,
+      "path": "docs/signals.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 13,
+      "insertions": 19,
+      "path": "docs/tutorial/database.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 26,
+      "insertions": 26,
+      "path": "requirements/tests-min.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 13,
+      "insertions": 6,
+      "path": "tests/test_json_tag.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 5,
+      "deletions": 22,
+      "insertions": 28,
+      "path": "tests/test_user_error_handler.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 10,
+      "insertions": 21,
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 25,
+      "insertions": 25,
+      "path": "docs/_static/flask-horizontal.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 5,
+      "insertions": 20,
+      "path": "docs/_static/flask-icon.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 25,
+      "insertions": 25,
+      "path": "docs/_static/flask-vertical.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 5,
+      "insertions": 80,
+      "path": "docs/deploying/waitress.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 301,
+      "insertions": 146,
+      "path": "docs/deploying/wsgi-standalone.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 65,
+      "insertions": 7,
+      "path": "docs/foreword.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 23,
+      "insertions": 9,
+      "path": "docs/license.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 41,
+      "insertions": 42,
+      "path": "docs/patterns/appdispatch.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 82,
+      "insertions": 223,
+      "path": "docs/patterns/celery.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 7,
+      "insertions": 1,
+      "path": "docs/patterns/index.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 13,
+      "insertions": 6,
+      "path": "docs/patterns/sqlite3.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 7,
+      "insertions": 7,
+      "path": "docs/patterns/wtforms.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 13,
+      "insertions": 12,
+      "path": "examples/javascript/README.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 4,
+      "insertions": 4,
+      "path": "examples/javascript/js_example/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 5,
+      "insertions": 5,
+      "path": "examples/javascript/js_example/views.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 16,
+      "insertions": 16,
+      "path": "examples/tutorial/flaskr/auth.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 10,
+      "insertions": 10,
+      "path": "requirements/tests-min.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 22,
+      "insertions": 22,
+      "path": "requirements/tests-pallets-dev.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 18,
+      "insertions": 1,
+      "path": "tests/test_logging.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 13,
+      "insertions": 41,
+      "path": "tests/test_session_interface.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 4,
+      "deletions": 13,
+      "insertions": 3,
+      "path": "tests/test_subclassing.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 4,
+      "insertions": 11,
+      "path": ".devcontainer/on-create-command.sh",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 3,
+      "insertions": 17,
+      "path": "docs/contributing.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 241,
+      "insertions": 1,
+      "path": "docs/deploying/fastcgi.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 11,
+      "insertions": 87,
+      "path": "docs/deploying/gevent.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 27,
+      "insertions": 143,
+      "path": "docs/deploying/gunicorn.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 183,
+      "insertions": 6,
+      "path": "docs/patterns/distribute.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 168,
+      "insertions": 7,
+      "path": "docs/patterns/jquery.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 6,
+      "insertions": 5,
+      "path": "docs/patterns/viewdecorators.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 41,
+      "insertions": 19,
+      "path": "docs/shell.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 32,
+      "insertions": 27,
+      "path": "docs/tutorial/layout.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 33,
+      "insertions": 37,
+      "path": "docs/tutorial/views.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 10,
+      "insertions": 68,
+      "path": "examples/celery/requirements.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 33,
+      "insertions": 20,
+      "path": "examples/javascript/setup.cfg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 25,
+      "insertions": 2,
+      "path": "examples/javascript/setup.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 8,
+      "insertions": 7,
+      "path": "examples/tutorial/flaskr/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 5,
+      "insertions": 5,
+      "path": "examples/tutorial/flaskr/blog.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 25,
+      "insertions": 2,
+      "path": "examples/tutorial/setup.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 2,
+      "insertions": 4,
+      "path": "requirements-skip/README.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 6,
+      "insertions": 12,
+      "path": "requirements-skip/tests-dev.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 6,
+      "insertions": 12,
+      "path": "requirements-skip/tests-min.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 21,
+      "insertions": 42,
+      "path": "requirements-skip/tests-min.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 3,
+      "deletions": 15,
+      "insertions": 3,
+      "path": "src/flask/__main__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 124,
+      "insertions": 39,
+      "path": ".azure-pipelines.yml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 14,
+      "path": ".editorconfig",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 33,
+      "insertions": 2,
+      "path": ".github/ISSUE_TEMPLATE.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 28,
+      "path": ".github/ISSUE_TEMPLATE/bug-report.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 16,
+      "path": ".github/ISSUE_TEMPLATE/feature-request.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 19,
+      "insertions": 19,
+      "path": ".github/SECURITY.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 15,
+      "insertions": 40,
+      "path": ".github/pull_request_template.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 152,
+      "insertions": 0,
+      "path": "CODE_OF_CONDUCT.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 20,
+      "insertions": 1,
+      "path": "artwork/LICENSE.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/flask-horizontal.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/flask-vertical.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/pycharm-run-config.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/shortcut-icon.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 48,
+      "insertions": 0,
+      "path": "docs/advanced_foreword.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 46,
+      "insertions": 46,
+      "path": "docs/async_await.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 106,
+      "insertions": 4,
+      "path": "docs/becomingbig.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 6,
+      "insertions": 2,
+      "path": "docs/changelog.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 6,
+      "insertions": 4,
+      "path": "docs/extensions.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 209,
+      "insertions": 2,
+      "path": "docs/htmlfaq.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 13,
+      "insertions": 184,
+      "path": "docs/lifecycle.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 127,
+      "insertions": 2,
+      "path": "docs/patterns/errorpages.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 191,
+      "insertions": 5,
+      "path": "docs/patterns/fabric.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 3,
+      "insertions": 1,
+      "path": "docs/patterns/flashing.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 3,
+      "insertions": 2,
+      "path": "docs/patterns/mongoengine.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 8,
+      "insertions": 3,
+      "path": "docs/requirements.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 2,
+      "insertions": 2,
+      "path": "docs/tutorial/blog.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 6,
+      "insertions": 4,
+      "path": "docs/tutorial/index.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 28,
+      "path": "examples/celery/README.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 5,
+      "insertions": 44,
+      "path": "examples/celery/src/task_app/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 28,
+      "insertions": 28,
+      "path": "examples/javascript/LICENSE.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 5,
+      "insertions": 1,
+      "path": "examples/javascript/MANIFEST.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 3,
+      "insertions": 3,
+      "path": "examples/javascript/tests/test_js_example.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 28,
+      "insertions": 28,
+      "path": "examples/tutorial/LICENSE.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 7,
+      "insertions": 1,
+      "path": "examples/tutorial/MANIFEST.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 2,
+      "insertions": 4,
+      "path": "examples/tutorial/flaskr/db.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 31,
+      "insertions": 18,
+      "path": "examples/tutorial/setup.cfg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 3,
+      "insertions": 3,
+      "path": "examples/tutorial/tests/test_auth.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 2,
+      "insertions": 2,
+      "path": "flask/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 15,
+      "insertions": 15,
+      "path": "pre-commit.yaml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "requirements/build.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 6,
+      "insertions": 6,
+      "path": "requirements/tests-dev.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 5,
+      "insertions": 5,
+      "path": "requirements/tests-pallets-dev.in",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 145,
+      "insertions": 0,
+      "path": "src/flask/_compat.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 7,
+      "path": "src/flask/sansio/README.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 4,
+      "insertions": 4,
+      "path": "tests/test_apps/blueprintapp/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 7,
+      "insertions": 0,
+      "path": "tests/test_apps/cliapp/factory.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "tests/test_apps/subdomaintestmodule/__init__.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 4,
+      "insertions": 6,
+      "path": "tests/test_converters.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 70,
+      "path": "tests/test_request.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 2,
+      "deletions": 33,
+      "insertions": 33,
+      "path": "tests/typing/typing_error_handler.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 17,
+      "path": ".devcontainer/devcontainer.json",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 16,
+      "insertions": 0,
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 9,
+      "path": "CHANGES",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 28,
+      "insertions": 0,
+      "path": "LICENSE.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 28,
+      "path": "LICENSE.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 290,
+      "insertions": 0,
+      "path": "artwork/logo-full.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 165,
+      "insertions": 0,
+      "path": "artwork/logo-lineart.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/flask-icon.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/flask-logo.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 17,
+      "path": "docs/_static/flask-logo.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 23,
+      "path": "docs/_static/flask-name.svg",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/no.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/pycharm-runconfig.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/yes.png",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 4,
+      "path": "docs/changes.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 66,
+      "path": "docs/deploying/apache-httpd.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 61,
+      "insertions": 0,
+      "path": "docs/deploying/cgi.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 69,
+      "path": "docs/deploying/nginx.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 33,
+      "path": "docs/deploying/proxy_fix.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 125,
+      "path": "docs/gevent.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/logging.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 63,
+      "insertions": 0,
+      "path": "docs/patterns/apierrors.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "docs/patterns/caching.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "docs/patterns/deferredcallbacks.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 5,
+      "path": "docs/patterns/favicon.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/patterns/lazyloading.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 7,
+      "insertions": 0,
+      "path": "docs/patterns/mongokit.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/patterns/requestchecksum.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/patterns/singlepageapplications.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "docs/patterns/templateinheritance.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 200,
+      "insertions": 0,
+      "path": "docs/styleguide.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 2,
+      "path": "docs/tutorial/next.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/tutorial/templates.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 107,
+      "insertions": 0,
+      "path": "docs/unicode.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 472,
+      "insertions": 0,
+      "path": "docs/upgrading.rst",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 4,
+      "path": "examples/celery/make_celery.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 23,
+      "path": "examples/celery/src/task_app/tasks.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 108,
+      "path": "examples/celery/src/task_app/templates/index.html",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 38,
+      "path": "examples/celery/src/task_app/views.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "examples/javascript/.gitignore",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 31,
+      "insertions": 0,
+      "path": "examples/javascript/LICENSE",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 28,
+      "path": "examples/javascript/LICENSE.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 4,
+      "insertions": 4,
+      "path": "examples/javascript/js_example/templates/base.html",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 5,
+      "insertions": 2,
+      "path": "examples/javascript/js_example/templates/fetch.html",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 28,
+      "insertions": 0,
+      "path": "examples/javascript/js_example/templates/plain.html",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 29,
+      "path": "examples/javascript/js_example/templates/xhr.html",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "examples/tutorial/.gitignore",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 31,
+      "insertions": 0,
+      "path": "examples/tutorial/LICENSE",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 28,
+      "path": "examples/tutorial/LICENSE.txt",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "examples/tutorial/tests/conftest.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 2,
+      "path": "examples/tutorial/tests/test_blog.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "examples/tutorial/tests/test_db.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "src/flask/py.typed",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 2,
+      "path": "tests/static/config.toml",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "path": "tests/test_apps/.env",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "path": "tests/test_apps/cliapp/app.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "path": "tests/test_apps/cliapp/importerrorapp.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "path": "tests/test_apps/cliapp/multiapp.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 12,
+      "insertions": 0,
+      "path": "tests/test_deprecations.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 6,
+      "insertions": 0,
+      "path": "tests/test_meta.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 32,
+      "path": "tests/type_check/typing_app_decorators.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 33,
+      "path": "tests/type_check/typing_error_handler.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 112,
+      "path": "tests/type_check/typing_route.py",
+      "repository": "Flask"
+    },
+    {
+      "commits": 53,
+      "deletions": 105,
+      "insertions": 188,
+      "path": ".github/workflows/run-tests.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 45,
+      "deletions": 1145,
+      "insertions": 1712,
+      "path": "tests/test_requests.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 41,
+      "deletions": 38,
+      "insertions": 490,
+      "path": "HISTORY.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 39,
+      "deletions": 89,
+      "insertions": 194,
+      "path": "docs/user/advanced.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 35,
+      "deletions": 83,
+      "insertions": 157,
+      "path": ".github/workflows/codeql-analysis.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 29,
+      "deletions": 236,
+      "insertions": 132,
+      "path": "setup.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 26,
+      "deletions": 28,
+      "insertions": 52,
+      "path": ".github/workflows/lint.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 24,
+      "deletions": 128,
+      "insertions": 78,
+      "path": "README.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 21,
+      "deletions": 42,
+      "insertions": 63,
+      "path": ".pre-commit-config.yaml",
+      "repository": "requests"
+    },
+    {
+      "commits": 21,
+      "deletions": 1312,
+      "insertions": 330,
+      "path": "requests/utils.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 20,
+      "deletions": 63,
+      "insertions": 158,
+      "path": ".github/workflows/publish.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 19,
+      "deletions": 1233,
+      "insertions": 259,
+      "path": "requests/models.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 19,
+      "deletions": 140,
+      "insertions": 1295,
+      "path": "src/requests/utils.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 18,
+      "deletions": 145,
+      "insertions": 893,
+      "path": "src/requests/adapters.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 18,
+      "deletions": 157,
+      "insertions": 1341,
+      "path": "src/requests/models.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 17,
+      "deletions": 22,
+      "insertions": 147,
+      "path": "pyproject.toml",
+      "repository": "requests"
+    },
+    {
+      "commits": 16,
+      "deletions": 53,
+      "insertions": 39,
+      "path": "requests/__version__.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 16,
+      "deletions": 1067,
+      "insertions": 300,
+      "path": "requests/sessions.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 16,
+      "deletions": 16,
+      "insertions": 23,
+      "path": "requirements-dev.txt",
+      "repository": "requests"
+    },
+    {
+      "commits": 15,
+      "deletions": 39,
+      "insertions": 40,
+      "path": "docs/community/faq.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 15,
+      "deletions": 25,
+      "insertions": 33,
+      "path": "docs/user/quickstart.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 15,
+      "deletions": 400,
+      "insertions": 629,
+      "path": "tests/test_utils.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 14,
+      "deletions": 24,
+      "insertions": 38,
+      "path": "src/requests/__version__.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 13,
+      "deletions": 27,
+      "insertions": 35,
+      "path": "docs/index.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 11,
+      "deletions": 10,
+      "insertions": 29,
+      "path": ".github/workflows/lock-issues.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 11,
+      "deletions": 88,
+      "insertions": 1008,
+      "path": "src/requests/sessions.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 10,
+      "deletions": 243,
+      "insertions": 112,
+      "path": "requests/__init__.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 10,
+      "deletions": 705,
+      "insertions": 217,
+      "path": "requests/adapters.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 10,
+      "deletions": 12,
+      "insertions": 23,
+      "path": "tox.ini",
+      "repository": "requests"
+    },
+    {
+      "commits": 9,
+      "deletions": 84,
+      "insertions": 33,
+      "path": "docs/dev/contributing.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 9,
+      "deletions": 35,
+      "insertions": 254,
+      "path": "src/requests/__init__.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "deletions": 12,
+      "insertions": 15,
+      "path": "AUTHORS.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "deletions": 25,
+      "insertions": 24,
+      "path": "Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "deletions": 110,
+      "insertions": 31,
+      "path": "docs/_templates/sidebarintro.html",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "deletions": 25,
+      "insertions": 20,
+      "path": "setup.cfg",
+      "repository": "requests"
+    },
+    {
+      "commits": 8,
+      "deletions": 117,
+      "insertions": 195,
+      "path": "tests/test_lowlevel.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "deletions": 102,
+      "insertions": 37,
+      "path": "docs/_templates/sidebarlogo.html",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "deletions": 156,
+      "insertions": 30,
+      "path": "requests/exceptions.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "deletions": 11,
+      "insertions": 199,
+      "path": "src/requests/_types.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 7,
+      "deletions": 16,
+      "insertions": 131,
+      "path": "src/requests/compat.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 6,
+      "deletions": 16,
+      "insertions": 9,
+      "path": "docs/user/install.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 6,
+      "deletions": 23,
+      "insertions": 46,
+      "path": "src/requests/packages.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 6,
+      "deletions": 22,
+      "insertions": 71,
+      "path": "tests/testserver/server.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 3,
+      "insertions": 33,
+      "path": ".github/dependabot.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 5,
+      "insertions": 43,
+      "path": ".github/workflows/close-issues.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 4,
+      "insertions": 36,
+      "path": ".github/workflows/typecheck.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 4,
+      "insertions": 28,
+      "path": ".github/workflows/zizmor.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 116,
+      "insertions": 11,
+      "path": "docs/community/vulnerabilities.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 13,
+      "insertions": 12,
+      "path": "docs/conf.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 61,
+      "insertions": 19,
+      "path": "requests/_internal_utils.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 173,
+      "insertions": 12,
+      "path": "requests/api.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 137,
+      "insertions": 65,
+      "path": "requests/compat.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 47,
+      "insertions": 401,
+      "path": "src/requests/auth.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 5,
+      "deletions": 23,
+      "insertions": 155,
+      "path": "src/requests/help.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 7,
+      "insertions": 73,
+      "path": ".github/CONTRIBUTING.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 3,
+      "insertions": 4,
+      "path": "docs/api.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 187,
+      "insertions": 68,
+      "path": "requests/help.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 6,
+      "insertions": 57,
+      "path": "src/requests/_internal_utils.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 5,
+      "insertions": 167,
+      "path": "src/requests/exceptions.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 7,
+      "insertions": 135,
+      "path": "src/requests/status_codes.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 4,
+      "deletions": 10,
+      "insertions": 53,
+      "path": "tests/conftest.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 21,
+      "insertions": 105,
+      "path": ".github/SECURITY.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 2,
+      "insertions": 3,
+      "path": "MANIFEST.in",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 1052,
+      "insertions": 313,
+      "path": "Pipfile.lock",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 16,
+      "insertions": 2,
+      "path": "docs/community/out-there.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 33,
+      "insertions": 10,
+      "path": "docs/community/support.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 65,
+      "insertions": 1,
+      "path": "docs/dev/todo.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 4,
+      "insertions": 13,
+      "path": "docs/user/authentication.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 388,
+      "insertions": 83,
+      "path": "requests/auth.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 639,
+      "insertions": 90,
+      "path": "requests/cookies.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 36,
+      "insertions": 22,
+      "path": "requests/packages.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 80,
+      "insertions": 705,
+      "path": "src/requests/cookies.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 9,
+      "insertions": 57,
+      "path": "src/requests/hooks.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 0,
+      "insertions": 17,
+      "path": "tests/certs/expired/ca/ca.cnf",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 28,
+      "insertions": 50,
+      "path": "tests/certs/expired/ca/ca.crt",
+      "repository": "requests"
+    },
+    {
+      "commits": 3,
+      "deletions": 55,
+      "insertions": 24,
+      "path": "tests/test_testserver.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 2,
+      "insertions": 8,
+      "path": ".github/CODE_OF_CONDUCT.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 29,
+      "path": ".readthedocs.yaml",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 27,
+      "insertions": 4,
+      "path": ".travis.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 62,
+      "insertions": 5,
+      "path": "appveyor.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 173,
+      "insertions": 8,
+      "path": "docs/_static/custom.css",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 110,
+      "insertions": 0,
+      "path": "docs/_templates/hacks.html",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 3,
+      "insertions": 1,
+      "path": "docs/community/recommended.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 13,
+      "insertions": 0,
+      "path": "docs/community/updates.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 47,
+      "insertions": 0,
+      "path": "docs/dev/philosophy.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 4,
+      "path": "docs/requirements.txt",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 47,
+      "insertions": 0,
+      "path": "docs/user/intro.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 19,
+      "insertions": 1,
+      "path": "requests/certs.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 37,
+      "insertions": 3,
+      "path": "requests/hooks.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 210,
+      "insertions": 87,
+      "path": "requests/status_codes.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 108,
+      "insertions": 3,
+      "path": "requests/structures.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 8,
+      "insertions": 188,
+      "path": "src/requests/api.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 0,
+      "insertions": 18,
+      "path": "src/requests/certs.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 20,
+      "insertions": 150,
+      "path": "src/requests/structures.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 9,
+      "insertions": 10,
+      "path": "tests/__init__.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 26,
+      "insertions": 54,
+      "path": "tests/certs/expired/ca/ca-private.key",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 1,
+      "insertions": 2,
+      "path": "tests/certs/expired/ca/ca.srl",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 12,
+      "insertions": 31,
+      "path": "tests/certs/expired/server/server.csr",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 26,
+      "insertions": 54,
+      "path": "tests/certs/expired/server/server.key",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 37,
+      "insertions": 81,
+      "path": "tests/certs/expired/server/server.pem",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 12,
+      "insertions": 36,
+      "path": "tests/certs/mtls/client/client.csr",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 26,
+      "insertions": 54,
+      "path": "tests/certs/mtls/client/client.key",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 37,
+      "insertions": 81,
+      "path": "tests/certs/mtls/client/client.pem",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 12,
+      "insertions": 31,
+      "path": "tests/certs/valid/server/server.csr",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 26,
+      "insertions": 54,
+      "path": "tests/certs/valid/server/server.key",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 39,
+      "insertions": 85,
+      "path": "tests/certs/valid/server/server.pem",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 10,
+      "insertions": 12,
+      "path": "tests/compat.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 2,
+      "insertions": 10,
+      "path": "tests/test_adapters.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 18,
+      "insertions": 14,
+      "path": "tests/test_help.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 2,
+      "deletions": 18,
+      "insertions": 33,
+      "path": "tests/test_structures.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": ".coveragerc",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 5,
+      "path": ".git-blame-ignore-revs",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 81,
+      "path": ".github/AI_POLICY.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 8,
+      "path": ".github/CODEOWNERS",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": ".github/FUNDING.yml",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": ".github/ISSUE_TEMPLATE.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 7,
+      "insertions": 9,
+      "path": ".github/ISSUE_TEMPLATE/Bug_report.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 3,
+      "path": ".github/ISSUE_TEMPLATE/Custom.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 3,
+      "path": ".github/ISSUE_TEMPLATE/Feature_request.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 6,
+      "path": ".gitignore",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "path": "CODE_OF_CONDUCT.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 57,
+      "insertions": 0,
+      "path": "CONTRIBUTING.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 10,
+      "insertions": 172,
+      "path": "LICENSE",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 2,
+      "path": "NOTICE",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 25,
+      "insertions": 0,
+      "path": "Pipfile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 96,
+      "insertions": 0,
+      "path": "SECURITY.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 229,
+      "insertions": 0,
+      "path": "_appveyor/install.ps1",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 116,
+      "insertions": 0,
+      "path": "docs/_static/konami.js",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/requests-logo-small.jpg",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/requests-sidebar.jpg",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "docs/_static/requests-sidebar.png",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 33,
+      "path": "docs/_templates/sidebar.html",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "docs/community/release-process.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "docs/dev/authors.rst",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 1,
+      "insertions": 1,
+      "path": "docs/make.bat",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "ext/flower-of-life.jpg",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "ext/kr-compressed.png",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "ext/psf-compressed.png",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "ext/ss-compressed.png",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "ext/ss.png",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 3,
+      "insertions": 0,
+      "path": "pytest.ini",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "path": "src/requests/py.typed",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 10,
+      "path": "tests/certs/README.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 13,
+      "path": "tests/certs/expired/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 11,
+      "path": "tests/certs/expired/README.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 13,
+      "path": "tests/certs/expired/ca/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 16,
+      "path": "tests/certs/expired/server/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 24,
+      "path": "tests/certs/expired/server/cert.cnf",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 7,
+      "path": "tests/certs/mtls/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 4,
+      "path": "tests/certs/mtls/README.md",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 16,
+      "path": "tests/certs/mtls/client/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "path": "tests/certs/mtls/client/ca",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 26,
+      "path": "tests/certs/mtls/client/cert.cnf",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "path": "tests/certs/valid/ca",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 16,
+      "path": "tests/certs/valid/server/Makefile",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 0,
+      "insertions": 31,
+      "path": "tests/certs/valid/server/cert.cnf",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 8,
+      "insertions": 7,
+      "path": "tests/test_hooks.py",
+      "repository": "requests"
+    },
+    {
+      "commits": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "path": "tests/utils.py",
+      "repository": "requests"
+    }
+  ]
+}
