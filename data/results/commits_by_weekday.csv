@@ -1,0 +1,15 @@
+﻿repository,weekday,weekday_number,commits
+Flask,Mon,1,304
+Flask,Tue,2,353
+Flask,Wed,3,263
+Flask,Thu,4,242
+Flask,Fri,5,268
+Flask,Sat,6,175
+Flask,Sun,7,162
+requests,Mon,1,132
+requests,Tue,2,73
+requests,Wed,3,129
+requests,Thu,4,59
+requests,Fri,5,75
+requests,Sat,6,67
+requests,Sun,7,39

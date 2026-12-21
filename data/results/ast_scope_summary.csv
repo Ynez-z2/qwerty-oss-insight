@@ -1,0 +1,5 @@
+﻿repository,scope,absolute_change,affected_files
+Flask,source,987,61
+Flask,tests,1808,28
+requests,source,632,33
+requests,tests,836,20

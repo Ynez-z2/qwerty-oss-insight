@@ -1,0 +1,3 @@
+﻿repository,commits,fix_commits,merge_commits,non_merge_commits,author_emails,file_changes,insertions,deletions,first_commit,last_commit,fix_ratio_percent
+Flask,1767,247,733,1034,215,3049,40576,37278,2020-02-06T18:52:59+00:00,2026-10-30T15:05:20+00:00,13.98
+requests,574,99,120,454,159,966,15651,13431,2020-01-06T09:24:02+00:00,2026-12-03T22:56:05+00:00,17.25
