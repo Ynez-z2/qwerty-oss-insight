@@ -1,0 +1,17 @@
+{
+  "since": "2020-01-01T00:00:00+00:00",
+  "until": "2026-12-20T23:59:59+00:00",
+  "max_commits": 0,
+  "repositories": [
+    {
+      "name": "requests",
+      "url": "https://github.com/psf/requests.git",
+      "rev": "main"
+    },
+    {
+      "name": "Flask",
+      "url": "https://github.com/pallets/flask.git",
+      "rev": "main"
+    }
+  ]
+}
