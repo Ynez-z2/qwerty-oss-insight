@@ -6,7 +6,7 @@ import re
 
 from git import Repo
 
-from qwerty.models import CommitRecord, FileChangeRecord, RepositorySnapshot
+from ossinsight.models import CommitRecord, FileChangeRecord, RepositorySnapshot
 
 FIX_PATTERN = re.compile(
     r"\b(?:fix(?:e[sd]|ing)?|bug(?:fix)?|regression|crash|defect)\b",

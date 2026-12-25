@@ -16,7 +16,7 @@
   "repositories": [
     {
       "head_sha": "49943b5a94413a530761350f04e896f76e8d620e",
-      "local_path": "/tmp/qwerty-repositories/Flask",
+      "local_path": "/tmp/oss-insight-repositories/Flask",
       "name": "Flask",
       "rev": "main",
       "run_id": "20261220T074827Z-d451d5f3",
@@ -24,7 +24,7 @@
     },
     {
       "head_sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
-      "local_path": "/tmp/qwerty-repositories/requests",
+      "local_path": "/tmp/oss-insight-repositories/requests",
       "name": "requests",
       "rev": "main",
       "run_id": "20261220T074827Z-d451d5f3",

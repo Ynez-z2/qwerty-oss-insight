@@ -10,7 +10,7 @@ from typing import Callable
 import libcst as cst
 from git import Repo
 
-from qwerty.models import (
+from ossinsight.models import (
     AstChangeRecord,
     AstFileRecord,
     CommitRecord,
