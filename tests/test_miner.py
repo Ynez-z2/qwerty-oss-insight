@@ -1,7 +1,7 @@
 import pytest
 
-from qwerty.miner import is_fix_commit, mine_repository
-from qwerty.models import RepositorySnapshot
+from ossinsight.miner import is_fix_commit, mine_repository
+from ossinsight.models import RepositorySnapshot
 
 
 @pytest.mark.parametrize(

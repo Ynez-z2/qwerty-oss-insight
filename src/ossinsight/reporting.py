@@ -13,7 +13,7 @@ matplotlib.use("Agg")
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
 
-from qwerty.storage import ResultStore
+from ossinsight.storage import ResultStore
 
 COLORS = {"requests": "#2563A6", "Flask": "#D97706"}
 WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]

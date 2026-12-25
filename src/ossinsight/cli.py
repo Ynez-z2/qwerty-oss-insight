@@ -1,4 +1,4 @@
-"""qwerty-insight 命令行入口。"""
+"""oss-insight 命令行入口。"""
 
 import argparse
 from datetime import datetime, timezone
@@ -7,13 +7,13 @@ from pathlib import Path
 import re
 from uuid import uuid4
 
-from qwerty import __version__
-from qwerty.ast_analysis import analyze_repository_fixes
-from qwerty.miner import mine_repository
-from qwerty.models import RepositorySpec, qwerty
-from qwerty.reporting import export_results
-from qwerty.repository import prepare_repository
-from qwerty.storage import ResultStore
+from ossinsight import __version__
+from ossinsight.ast_analysis import analyze_repository_fixes
+from ossinsight.miner import mine_repository
+from ossinsight.models import AnalysisBatch, RepositorySpec
+from ossinsight.reporting import export_results
+from ossinsight.repository import prepare_repository
+from ossinsight.storage import ResultStore
 
 NAME_PATTERN = re.compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -53,7 +53,7 @@ def run_mine(config_path: str, work_dir: str, database: str) -> str:
     config = load_config(config_path)
     created_at = datetime.now(timezone.utc).isoformat()
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:8]
-    run = qwerty(
+    run = AnalysisBatch(
         run_id=run_id,
         created_at=created_at,
         since=config["since"],
@@ -119,7 +119,7 @@ def run_ast(database: str, run_id: str | None, max_fix_commits: int = 0) -> str:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="qwerty-insight",
+        prog="oss-insight",
         description="使用 GitPython 与 LibCST 分析开源 Python 仓库的提交规律和修复提交。",
     )
     parser.add_argument("--version", action="version", version=__version__)
@@ -128,15 +128,15 @@ def build_parser() -> argparse.ArgumentParser:
     mine = subparsers.add_parser("mine", help="克隆仓库并采集提交与文件变更")
     mine.add_argument("--config", default="repositories.json")
     mine.add_argument("--work-dir", default=".repositories")
-    mine.add_argument("--database", default="data/results/qwerty.sqlite3")
+    mine.add_argument("--database", default="data/results/results.sqlite3")
 
     ast = subparsers.add_parser("ast", help="分析指定批次的修复提交 AST")
-    ast.add_argument("--database", default="data/results/qwerty.sqlite3")
+    ast.add_argument("--database", default="data/results/results.sqlite3")
     ast.add_argument("--run-id")
     ast.add_argument("--max-fix-commits", type=int, default=0)
 
     export = subparsers.add_parser("export", help="导出 CSV、JSON 和图表")
-    export.add_argument("--database", default="data/results/qwerty.sqlite3")
+    export.add_argument("--database", default="data/results/results.sqlite3")
     export.add_argument("--run-id")
     export.add_argument("--output", default="data/results")
     export.add_argument("--figures", default="figures")
@@ -144,7 +144,7 @@ def build_parser() -> argparse.ArgumentParser:
     all_command = subparsers.add_parser("all", help="依次执行采集、AST 分析和结果导出")
     all_command.add_argument("--config", default="repositories.json")
     all_command.add_argument("--work-dir", default=".repositories")
-    all_command.add_argument("--database", default="data/results/qwerty.sqlite3")
+    all_command.add_argument("--database", default="data/results/results.sqlite3")
     all_command.add_argument("--output", default="data/results")
     all_command.add_argument("--figures", default="figures")
     all_command.add_argument("--max-fix-commits", type=int, default=0)

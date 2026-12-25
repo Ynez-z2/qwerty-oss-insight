@@ -1,4 +1,4 @@
-"""SQLite 持久化层，默认数据库文件名为 qwerty.sqlite3。"""
+"""SQLite 持久化层，默认数据库文件名为 results.sqlite3。"""
 
 import json
 import sqlite3
@@ -6,13 +6,13 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Iterable
 
-from qwerty.models import (
+from ossinsight.models import (
     AstChangeRecord,
     AstFileRecord,
     CommitRecord,
     FileChangeRecord,
     RepositorySnapshot,
-    qwerty,
+    AnalysisBatch,
 )
 
 
@@ -126,7 +126,7 @@ class ResultStore:
 
     def create_run(
         self,
-        run: qwerty,
+        run: AnalysisBatch,
         snapshots: Iterable[RepositorySnapshot],
         config: dict,
     ) -> None:

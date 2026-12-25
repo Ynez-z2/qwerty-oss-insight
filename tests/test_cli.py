@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from qwerty.cli import load_config, main
+from ossinsight.cli import load_config, main
 
 
 def test_config_requires_timezone(tmp_path: Path):
@@ -41,7 +41,7 @@ def test_complete_cli_pipeline(small_repository, tmp_path: Path):
         ),
         encoding="utf-8",
     )
-    database = tmp_path / "results" / "qwerty.sqlite3"
+    database = tmp_path / "results" / "results.sqlite3"
     output = tmp_path / "results"
     figures = tmp_path / "figures"
     exit_code = main(

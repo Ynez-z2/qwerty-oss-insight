@@ -12,8 +12,8 @@ class RepositorySpec:
 
 
 @dataclass(frozen=True)
-class qwerty:
-    """分析批次实体；按课程要求保留小写实体名 qwerty。"""
+class AnalysisBatch:
+    """分析批次实体，对应一次采集与分析运行记录。"""
 
     run_id: str
     created_at: str

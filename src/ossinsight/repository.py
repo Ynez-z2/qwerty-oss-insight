@@ -4,7 +4,7 @@ from pathlib import Path
 
 from git import Repo
 
-from qwerty.models import RepositorySnapshot, RepositorySpec
+from ossinsight.models import RepositorySnapshot, RepositorySpec
 
 
 def prepare_repository(

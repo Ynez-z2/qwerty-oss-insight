@@ -3,15 +3,15 @@ from collections import Counter
 import libcst as cst
 import pytest
 
-from qwerty.ast_analysis import (
+from ossinsight.ast_analysis import (
     analyze_repository_fixes,
     compare_node_counts,
     count_node_types,
     decode_python_source,
     is_test_path,
 )
-from qwerty.miner import mine_repository
-from qwerty.models import RepositorySnapshot
+from ossinsight.miner import mine_repository
+from ossinsight.models import RepositorySnapshot
 
 
 def test_count_semantic_nodes_ignores_whitespace():

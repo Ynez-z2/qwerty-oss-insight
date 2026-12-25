@@ -1,10 +1,10 @@
-from qwerty.models import CommitRecord, RepositorySnapshot, qwerty
-from qwerty.storage import ResultStore
+from ossinsight.models import AnalysisBatch, CommitRecord, RepositorySnapshot
+from ossinsight.storage import ResultStore
 
 
-def test_qwerty_run_and_commit_round_trip(tmp_path):
-    database = tmp_path / "qwerty.sqlite3"
-    run = qwerty(
+def test_analysis_batch_and_commit_round_trip(tmp_path):
+    database = tmp_path / "results.sqlite3"
+    run = AnalysisBatch(
         run_id="run-001",
         created_at="2026-12-20T10:00:00+00:00",
         since="2020-01-01T00:00:00+00:00",
@@ -44,4 +44,4 @@ def test_qwerty_run_and_commit_round_trip(tmp_path):
         loaded = store.get_fix_commits(run.run_id, "demo")
         assert loaded == [commit]
         assert isinstance(loaded[0].is_fix, bool)
-    assert database.name == "qwerty.sqlite3"
+    assert database.name == "results.sqlite3"
